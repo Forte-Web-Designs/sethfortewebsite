@@ -1783,6 +1783,12 @@
         [data-theme="dark"] .gap-name { color: #F0A736; }
         @media (max-width: 560px) { .gap-mark { width: 30px; height: 30px; } }
 
+        /* The accent is ~3.8:1 on this panel, under AA for body-size link
+           text. One shade darker clears it; dark mode already passes. */
+        :root:not([data-theme="dark"]) .bw-story a:not(.btn-youtube):not(.btn-link) {
+            color: #006FB8;
+        }
+
         .bw-tagline {
             margin: 1.5rem 0 0;
             font-family: var(--font-display);
@@ -2012,7 +2018,7 @@
 
                         <h2 class="section-heading">Some ideas deserve to <span class="gradient-text">leave the screen</span>.</h2>
                         <p class="about-text">Most of my working life is spent building software and systems through Launch Forte. But there's a whole other side of me: a husband, dad, gamer, and a curious guy who wanted to make something that wasn't work.</p>
-                        <p class="about-text">So I started a little studio called Good at Play. Games and puzzles, some you play on a screen and some you can hold: stories, choices, printed things, and whatever the idea actually needs. The first one is in progress, and I'm learning most of it as I go.</p>
+                        <p class="about-text">So I started a little studio called <a href="https://goodatplay.com" target="_blank" rel="noopener">Good at Play</a>. Games and puzzles, some you play on a screen and some you can hold: stories, choices, printed things, and whatever the idea actually needs. The first one is in progress, and I'm learning most of it as I go.</p>
                         <p class="about-text">I'm not trying to build the biggest or flashiest thing. I want to make something people enjoy, get better at it with each one, and tell the story of how it came together.</p>
                         <p class="bw-tagline">Part code. Part craftsmanship. All curiosity.</p>
 
