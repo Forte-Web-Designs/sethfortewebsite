@@ -1758,10 +1758,11 @@
         }
         .bw-story .section-heading { max-width: 24ch; }
         .bw-story .about-text { margin-bottom: 1rem; }
-        /* Good at Play mark. Drawn inline rather than loaded: it is small,
-           it has to sit on both the light pane and the dark theme, and this
-           avoids a request for a handful of shapes. Brand colours are literal
-           on purpose; a logo should not re-tint with the theme. */
+        /* Good at Play mark: the real asset, cropped from the brand sheet to
+           the icon only, on transparency so it sits on the light pane and the
+           dark theme alike. The wordmark beside it stays live text rather than
+           part of the image: the sheet's wordmark is dark navy and would
+           disappear in dark mode, and text stays selectable and scalable. */
         .gap-lockup {
             /* flex, not inline-flex: the section label above is inline-flex,
                so an inline lockup shares its row instead of starting one. */
@@ -1770,7 +1771,7 @@
             gap: 0.6rem;
             margin: 0.25rem 0 1rem;
         }
-        .gap-mark { width: 38px; height: 33px; flex: none; }
+        .gap-mark { width: 34px; height: 34px; flex: none; display: block; }
         .gap-name {
             font-family: var(--font-display);
             font-variation-settings: var(--font-display-vars);
@@ -1780,7 +1781,7 @@
             color: #D4902B;
         }
         [data-theme="dark"] .gap-name { color: #F0A736; }
-        @media (max-width: 560px) { .gap-mark { width: 32px; height: 28px; } }
+        @media (max-width: 560px) { .gap-mark { width: 30px; height: 30px; } }
 
         .bw-tagline {
             margin: 1.5rem 0 0;
@@ -2001,15 +2002,11 @@
                     <div class="bw-story">
                         <p class="section-label">Beyond the Work</p>
                         <span class="gap-lockup">
-                            <svg class="gap-mark" viewBox="0 0 64 56" role="img" aria-label="Good at Play">
-                                <g fill="none" stroke="#1F2A33" stroke-width="2.6" stroke-linejoin="round">
-                                    <path d="M10.5 15.4c-1.3-5.2 2.3-9.6 7.1-8.2l27.2 17.9c4.3 2.6 4.3 6.9 0 9.4L17.6 52.4c-4.8 1.4-8.4-3-7.1-8.2Z" fill="#4E9A91"/>
-                                    <path d="M15.2 12.1c-1.2-4.9 2.2-9.1 6.7-7.8l25.7 16.9c4.1 2.4 4.1 6.5 0 8.9L21.9 47c-4.5 1.3-7.9-2.9-6.7-7.8Z" fill="#F0A736"/>
-                                </g>
-                                <circle cx="29" cy="25.5" r="2.5" fill="#1F2A33"/>
-                                <circle cx="38.5" cy="25.5" r="2.5" fill="#1F2A33"/>
-                                <path d="M55 4.5c.9 4.3 1.7 5.1 6 6-4.3.9-5.1 1.7-6 6-.9-4.3-1.7-5.1-6-6 4.3-.9 5.1-1.7 6-6Z" fill="#F0543F"/>
-                            </svg>
+                            <!-- alt is empty on purpose: the studio name is in
+                                 the text beside it, so describing the mark too
+                                 would read it out twice. -->
+                            <img class="gap-mark" src="/media/logos/good-at-play-icon.png"
+                                 alt="" width="192" height="192" loading="lazy" decoding="async">
                             <span class="gap-name">Good at Play</span>
                         </span>
 
