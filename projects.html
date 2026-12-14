@@ -1752,63 +1752,7 @@
            the sticky header when an anchor lands. */
         #about, #projects, #results, #reviews, #writing, #contact { scroll-margin-top: 90px; }
         
-        /* ---------- Forte Signals ----------
-           Personal, quiet, and built from the same tokens as the rest of the
-           page. Deliberately NOT a marketing unit: no illustration, no count,
-           no popup. The GHL iframe carries the fields. */
-        .signals {
-            padding: var(--sp-12) 2rem;
-            border-radius: var(--radius-4xl);
-            background: var(--n-50);
-            box-shadow: inset 0 0 0 1px var(--border);
-        }
-        .signals .section-heading { max-width: 22ch; margin-bottom: 1.25rem; }
-        .signals-copy {
-            color: var(--n-600);
-            font-size: var(--text-lg);
-            line-height: 1.75;
-            max-width: 62ch;
-            margin: 0 0 1rem;
-        }
-        .signals-copy-last { margin-bottom: 2rem; }
-        .signals-form {
-            position: relative;
-            max-width: 520px;
-            height: 363px;
-            margin-bottom: 1rem;
-            border-radius: var(--radius-3xl);
-            overflow: hidden;
-            background: var(--paper);
-            box-shadow: inset 0 0 0 1px var(--border);
-        }
-        /* GHL's embed script promotes the iframe to position:absolute, which
-           takes it out of flow. Without a height here the wrapper collapses
-           to zero and overflow:hidden clips the form away entirely. */
-        .signals-form iframe {
-            display: block;
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-        }
-        .signals-fine {
-            margin: 1rem 0 0;
-            font-size: var(--text-sm);
-            color: var(--n-500);
-            line-height: 1.6;
-        }
-        /* The live gate still guards the form: data-signals-live="false"
-           hides it and stops the GHL request, for any future pause. */
-        #signals[data-signals-live="false"] [data-signals-form] { display: none; }
-
-        @media (max-width: 640px) {
-            .signals { padding: var(--sp-10) 1.25rem; border-radius: var(--radius-3xl); }
-            .signals-copy { font-size: var(--text-base); }
-            .signals-form { max-width: 100%; }
-            /* GHL stacks its layout below ~480px; give the wrapper room so
-               the submit button is never cut off. */
-            .signals-form { height: 400px; }
-        }
+}
         
         /* ---------- Beyond the Work ----------
            Personal making section. Same tokens, type and card grammar as the
@@ -2554,24 +2498,6 @@
     })();
     </script>
 
-    <!-- GoHighLevel form embed script. Loaded ONLY when Forte Signals is live,
-         so a held page makes no third-party request. GHL owns the submission,
-         the success state and the subscriber record — there is deliberately no
-         local handler and no local subscriber store. -->
-    <script>
-        (function() {
-            var sec = document.getElementById('signals');
-            if (!sec || sec.getAttribute('data-signals-live') !== 'true') return;
-            // promote the parked URL only once the gate is open, so a held
-            // page never requests the form at all
-            var f = sec.querySelector('iframe[data-src]');
-            if (f) { f.src = f.getAttribute('data-src'); f.removeAttribute('data-src'); }
-            var t = document.createElement('script');
-            t.src = 'https://link.msgsndr.com/js/form_embed.js';
-            t.async = true;
-            document.body.appendChild(t);
-        })();
-    </script>
 <script>
 (function () {
   if (typeof gtag !== 'function') return;
