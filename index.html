@@ -1747,8 +1747,9 @@
            CSS/SVG rather than photographed, because none of these builds exist
            yet. Structured so a project grid can replace .bw-soon later. */
         .bw {
+            /* single column since the notebook panel was removed */
             display: grid;
-            grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+            grid-template-columns: 1fr;
             gap: 3rem;
             align-items: center;
             padding: var(--sp-12) 2.5rem;
@@ -1787,6 +1788,19 @@
            text. One shade darker clears it; dark mode already passes. */
         :root:not([data-theme="dark"]) .bw-story a:not(.btn-youtube):not(.btn-link) {
             color: #006FB8;
+        }
+
+        /* Studio button: the link out to goodatplay.com, given real weight
+           rather than sitting inline in a paragraph. */
+        .gap-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.8rem 1.4rem;
+        }
+        .gap-cta img { width: 22px; height: 22px; flex: none; display: block; }
+        @media (max-width: 560px) {
+            .gap-cta { width: 100%; justify-content: center; }
         }
 
         .bw-tagline {
@@ -2029,39 +2043,14 @@
                             <li class="bw-area">Making + Storytelling</li>
                         </ul>
 
-                        <!-- Personal channel: this section is the personal side.
-                             The hero button above is the business CTA and points
-                             at @LaunchForte instead. -->
-                        <a href="https://www.youtube.com/@SethForte" class="btn-youtube bw-youtube" target="_blank" rel="noopener">
-                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2C0 8.09 0 12 0 12s0 3.91.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14C24 15.91 24 12 24 12s0-3.91-.5-5.8ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></svg>
-                            <span>Follow Along on YouTube</span>
-                        </a>
-                    </div>
-
-                    <!-- Notebook panel: drawn entirely in CSS/SVG. No stock photos
-                         and no mock-ups of builds that do not exist yet. -->
-                    <div class="bw-visual" aria-hidden="true">
-                        <div class="bw-grid"></div>
-                        <svg class="bw-sketch" viewBox="0 0 280 320" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="140" cy="104" r="46"/>
-                            <circle cx="140" cy="104" r="15"/>
-                            <path d="M140 58v-14M140 164v14M94 104H80M200 104h14"/>
-                            <path d="M107 71 97 61M173 71l10-10M107 137l-10 10M173 137l10 10"/>
-                            <path d="M58 212h60v44H58zM162 212h60v44h-60z"/>
-                            <path d="M118 234h44"/>
-                            <path d="M78 212v-18M202 212v-18"/>
-                            <circle cx="78" cy="190" r="4"/>
-                            <circle cx="202" cy="190" r="4"/>
-                            <path d="M58 286h164" stroke-dasharray="4 6"/>
-                            <path d="M58 280v12M222 280v12"/>
-                        </svg>
-                        <div class="bw-measure"><span>idea</span><span>prototype</span><span>built</span></div>
                     </div>
                 </div>
 
                 <div class="bw-soon reveal">
-                    <p class="bw-soon-label">The workshop is just getting started.</p>
-                    <p class="bw-soon-text">First projects, experiments, and build videos coming soon.</p>
+                    <a href="https://goodatplay.com" class="btn-primary gap-cta" target="_blank" rel="noopener">
+                        <img src="/media/logos/good-at-play-icon.png" alt="" width="192" height="192" loading="lazy" decoding="async">
+                        <span>Visit Good at Play</span>
+                    </a>
                     <a href="/projects.html" class="btn-link bw-more">Read more &rarr;</a>
                 </div>
             </section>

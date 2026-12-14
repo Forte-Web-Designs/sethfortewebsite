@@ -1915,6 +1915,47 @@
         :root:not([data-theme="dark"]) .ws-step { background: #FFFFFF; }
         :root:not([data-theme="dark"]) .ws-area:hover { background: #FFFFFF; box-shadow: inset 0 0 0 1px var(--border-strong); }
 
+        /* The studio link is the hero's primary action. White pill on the
+           dark hero so it carries the most weight on the page, with the mark
+           inside it: the button should read as the brand, not a generic CTA.
+           The !important beats the hero-zone catch-all that repaints every
+           link in the dark zone translucent white. */
+        .gap-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.85rem 1.5rem;
+        }
+        .gap-cta img { width: 24px; height: 24px; flex: none; display: block; }
+        /* .hero-cta .btn-primary paints every hero button accent-blue with
+           !important, at higher specificity than .gap-cta alone. Matching it
+           is what it takes to make this one white: the logo's orange sits
+           better on white than on blue, and the button should read as the
+           studio's rather than as a generic site CTA. */
+        .hero-cta .gap-cta,
+        .hero-cta .gap-cta span,
+        [data-theme="dark"] .hero-cta .gap-cta,
+        [data-theme="dark"] .hero-cta .gap-cta span {
+            background: #FFFFFF !important;
+            color: #0A0A0A !important;
+            border-color: #FFFFFF !important;
+            /* The hero sets -webkit-text-fill-color: white for the dark video
+               ground. It beats `color` at paint time, so a white button's
+               label renders white-on-white unless this is reset too. */
+            -webkit-text-fill-color: #0A0A0A !important;
+        }
+        .hero-cta .gap-cta span { background: none !important; }
+        .hero-cta .gap-cta:hover,
+        .hero-cta .gap-cta:focus-visible,
+        [data-theme="dark"] .hero-cta .gap-cta:hover,
+        [data-theme="dark"] .hero-cta .gap-cta:focus-visible {
+            background: #F2F0ED !important;
+            color: #0A0A0A !important;
+        }
+        @media (max-width: 560px) {
+            .gap-cta { width: 100%; justify-content: center; }
+        }
+
         /* ---------- Hero rhythm ----------
            The default hero spacing was built for a headline that rotates
            words and needs room to breathe. This one is static, so the stack
@@ -2162,9 +2203,9 @@
                 <h1 class="hero-h1 hero-headline animate-up delay-1">Off the <span class="gradient-text">Screen</span>.</h1>
                 <p class="hero-sub animate-up delay-2">Ideas made real. By hand and by code.</p>
                 <div class="hero-cta animate-up delay-3">
-                    <a href="https://www.youtube.com/@SethForte" class="btn-youtube" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2C0 8.09 0 12 0 12s0 3.91.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14C24 15.91 24 12 24 12s0-3.91-.5-5.8ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></svg>
-                        <span>Follow Along on YouTube</span>
+                    <a href="https://goodatplay.com" class="btn-primary gap-cta" target="_blank" rel="noopener">
+                        <img src="/media/logos/good-at-play-icon.png" alt="" width="192" height="192" decoding="async">
+                        <span>Visit Good at Play</span>
                     </a>
                     <a href="#areas" class="hero-scroll-cue">What I'm Exploring <span aria-hidden="true">&darr;</span></a>
                 </div>
@@ -2270,20 +2311,6 @@
                         <h3 class="ws-area-title">Thinking Out Loud</h3>
                         <p class="ws-area-copy">Notebook sketches and workshop footage, but also the quieter stuff: what I'm learning, how the build went wrong, and conversations about work, family, curiosity, and figuring life out.</p>
                     </article>
-                </div>
-            </div>
-
-            <!-- Coming soon. Swap for a .ws-projects grid once real builds exist. -->
-            <div class="studio-section">
-                <div class="panel-quiet reveal ws-soon">
-                    <p class="section-label">Coming Soon</p>
-                    <h2 class="section-heading">The first one is <span class="gradient-text">underway</span>.</h2>
-                    <p class="about-text">I'm setting up the studio and learning one project at a time. The first is a short digital game: one role, one puzzle, and a reveal at the end. As I finish things, I'll share the designs, photos, code, lessons, and videos here. Some of it will be builds, some of it will be me thinking out loud. It all goes on my own channel rather than a separate brand, because the thread running through it is just me.</p>
-                    <a href="https://www.youtube.com/@SethForte" class="btn-youtube ws-youtube" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2C0 8.09 0 12 0 12s0 3.91.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14C24 15.91 24 12 24 12s0-3.91-.5-5.8ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></svg>
-                        <span>Follow Along on YouTube</span>
-                    </a>
-                    <p class="ws-soon-note">Genuinely early days: nothing finished, nothing for sale yet. The channel goes live with the first one. The studio has its own home at <a href="https://goodatplay.com" target="_blank" rel="noopener">goodatplay.com</a>.</p>
                 </div>
             </div>
 
