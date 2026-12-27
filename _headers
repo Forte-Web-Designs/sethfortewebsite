@@ -1,0 +1,13 @@
+# Private family guide: keep every file in it out of search results
+/dfw-activities
+  X-Robots-Tag: noindex, nofollow
+/dfw-activities/*
+  X-Robots-Tag: noindex, nofollow
+/dfw-activities/photos/*
+  Cache-Control: public, max-age=2592000
+/dfw-activities/fonts/*
+  Cache-Control: public, max-age=2592000
+/dfw-activities/icons/*
+  Cache-Control: public, max-age=2592000
+/dfw-activities/manifest.webmanifest
+  Content-Type: application/manifest+json
