@@ -425,7 +425,7 @@ dialog,#controls{width:100%;margin:auto 0 0;max-width:100%;max-height:94dvh;bord
 <button id="once" aria-pressed="false"><i data-ico="pin"></i>Park once</button>
 <button id="easy" aria-pressed="false"><i data-ico="basket"></i>Eat near play</button>
 </div>
-<div class="right"><div class="numBar"><span id="count" aria-live="polite"></span><button type="button" id="showNew" aria-label="See 48 new outings">48 new</button></div><div class="selector sort"><select id="sort" aria-label="Sort outings"><option value="picks">Top picks</option><option value="short">Shortest drive</option><option value="title">A to Z</option></select><i data-ico="down"></i></div></div></div>
+<div class="right"><div class="numBar"><span id="count" aria-live="polite"></span><button type="button" id="shareSaved" class="share" hidden>Copy link to my saved</button><button type="button" id="showNew" aria-label="See 48 new outings">48 new</button></div><div class="selector sort"><select id="sort" aria-label="Sort outings"><option value="picks">Top picks</option><option value="short">Shortest drive</option><option value="title">A to Z</option></select><i data-ico="down"></i></div></div></div>
 <div class="applied" hidden></div>
 <div class="grid" id="cards"></div>
 <div class="empty" hidden><h2></h2><p></p><button class="primary" id="reset">See all outings</button></div>
@@ -838,7 +838,7 @@ function render(){
  $('.empty h2').textContent=state.saved&&!favs.size?'No saved outings yet':'No outings match';
  $('.empty p').textContent=state.saved&&!favs.size?'Tap a heart to keep a place on this device.':'Try a longer drive or clear a filter.';
  $('#showNew').hidden=state.cat!=='all'||state.saved||state.fit||state.city||state.limit||state.checks.length||state.tags.length||state.mode!=='all'||!!state.query;
- $('#count').textContent=items.length+(state.saved?' saved':' outing'+(items.length===1?'':'s'));
+ $('#count').textContent=items.length+(state.saved?' saved':' outing'+(items.length===1?'':'s'));$('#shareSaved').hidden=!(state.saved&&favs.size);
  $('#random').disabled=!items.some(canSuggest);$('#random').style.opacity=$('#random').disabled ? .5 : 1;
  $('#once').setAttribute('aria-pressed',['once','one','walk'].includes(state.mode));
  $('#easy').setAttribute('aria-pressed',state.checks.includes('near'));
@@ -972,10 +972,13 @@ async function shareOuting(d) {
 }
 function openFromLink(){
  const hash=location.hash.slice(1).toLowerCase();
+ const imp=hash.match(/^saved=([\d,]*)$/);
+ if(imp){if(details.open)details.close();imp[1].split(',').map(Number).filter(n=>n&&get(n)).forEach(n=>favs.add(n));try{localStorage.setItem(prefs,JSON.stringify([...favs]))}catch{}try{history.replaceState(null,'',location.pathname+location.search)}catch{}state={...init(),saved:true};render();return}
  if(hash==='toddlers'){if(details.open)details.close();state={...init(),fit:'play'};render();return}
  const collection=({coffee:'cafes',new:'newspots',swimming:'swim',beaches:'openwater',hikes:'hike',museums:'museum',autumn:'fall',plans:'routes',kids:'little'})[hash]||((cafeCats.includes(hash)||swimCats.includes(hash)||routeCats.includes(hash)||museumCats.includes(hash)||Object.hasOwn(seasons,hash))?hash:null);
  if(typeof collection==='string'){if(details.open)details.close();state={...init(),cat:collection};render();return}const match=location.hash.match(/^#outing-(\d+)$/);if(match&&get(match[1]))detail(get(match[1]))}
 details.addEventListener('close',()=>{if(!details.open&&location.hash.startsWith('#outing-'))try{history.replaceState(null,'',location.pathname+location.search)}catch{}});
 window.addEventListener('hashchange',openFromLink);openFromLink();
 
+$('#shareSaved').onclick=async()=>{const url=location.origin+location.pathname+'#saved='+[...favs].join(',');const t=$('#shareSaved');try{if(navigator.share){await navigator.share({title:'My saved DFW outings',url})}else{await navigator.clipboard.writeText(url);t.textContent='Copied!';setTimeout(()=>t.textContent='Copy link to my saved',1800)}}catch{}};
 $('.brand').onclick=e=>{e.preventDefault();reset();window.scrollTo(0,0)};</script></body></html>
