@@ -1,0 +1,3060 @@
+<!DOCTYPE html>
+<html lang="en" data-studio>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seth Forte on Upwork | Seth Forte</title>
+    <link rel="icon" href="/favicon.png" type="image/png">
+    <meta name="description" content="Found me as Seth Forte on Upwork? Same person, same company. 60+ systems built through Launch Forte, an engineering led consulting company.">
+    <meta name="author" content="Seth Forte">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://sethforte.com/upwork">
+    <meta property="og:title" content="Seth Forte on Upwork | Seth Forte">
+    <meta property="og:description" content="Found me as Seth Forte on Upwork? Same person, same company. 60+ systems built through Launch Forte, an engineering led consulting company.">
+    <meta property="og:image" content="https://sethforte.com/headshot-6.jpg">
+    <meta property="og:site_name" content="Seth Forte">
+    <meta property="og:locale" content="en_US">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Seth Forte on Upwork | Seth Forte">
+    <meta name="twitter:description" content="Found me as Seth Forte on Upwork? Same person, same company. 60+ systems built through Launch Forte, an engineering led consulting company.">
+    <meta name="twitter:image" content="https://sethforte.com/headshot-6.jpg">
+
+    <link rel="canonical" href="https://sethforte.com/upwork">
+
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Seth Forte",
+        "alternateName": "Seth F",
+        "jobTitle": "Engineer and Founder, Launch Forte",
+        "url": "https://sethforte.com/upwork",
+        "image": "https://sethforte.com/headshot-6.jpg",
+        "sameAs": [
+            "https://www.upwork.com/freelancers/sethforte",
+            "https://www.linkedin.com/in/seth-forte/",
+            "https://launchforte.com"
+        ]
+    }
+    </script>
+
+    <link rel="preload" href="/fonts/Mona-Sans.var.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        /* Mona Sans, self-hosted — same face as the homepage and launchforte */
+        @font-face {
+            font-family: 'Mona Sans';
+            font-weight: 200 900;
+            font-display: swap;
+            font-style: normal;
+            font-stretch: 75% 125%;
+            src: url('/fonts/Mona-Sans.var.woff2') format('woff2-variations'),
+                 url('/fonts/Mona-Sans.var.woff2') format('woff2');
+        }
+
+        :root {
+            /* --- Studio tokens (mined from launchforte Pass 8) --- */
+            --font-sans: 'Mona Sans', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --font-display: 'Mona Sans', ui-sans-serif, system-ui, sans-serif;
+            --font-display-vars: 'wdth' 125;
+
+            --paper: #FFFFFF;
+            --paper-2: #FAFAFA;
+            --ink: #0A0A0A;
+            --ink-2: #171717;
+            --n-50:  #FAFAFA;  --n-100: #F5F5F5;  --n-200: #E5E5E5;
+            --n-300: #D4D4D4;  --n-400: #A3A3A3;  --n-500: #737373;
+            --n-600: #525252;  --n-700: #404040;  --n-800: #262626;
+            --n-900: #171717;  --n-950: #0A0A0A;
+
+            --accent: #0088DB;
+            --accent-hover: #0077C4;
+            --accent-tint: rgba(0, 136, 219, 0.10);
+
+            --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+            --dur-reveal: 700ms;
+            --dur-hover: 180ms;
+
+            --max-content: 1120px;
+
+            /* --- Legacy aliases: the page's existing component CSS reads these,
+                   so pointing them at Studio tokens restyles the page without
+                   touching a single component rule or any markup. --- */
+            --text-primary: var(--ink);
+            --text-secondary: var(--n-600);
+            --text-muted: var(--n-500);
+            --accent-subtle: var(--accent-tint);
+            --accent-glow: var(--accent-tint);
+            --accent-2: var(--accent);
+            --accent-3: var(--accent);
+            --accent-warm: var(--accent);
+            --background: var(--paper);
+            --background-alt: var(--paper);
+            --surface: var(--paper);
+            --surface-hover: var(--n-50);
+            --border: rgba(10, 10, 10, 0.08);
+            --border-light: rgba(10, 10, 10, 0.16);
+            --background-dark: var(--ink);
+            --card-bg: var(--paper);
+            --radius-sm: 6px;
+            --radius-md: 12px;
+            --radius-lg: 1rem;
+            --radius-xl: 1.5rem;
+            --radius-pill: 999px;
+            /* Studio's large radii — the card/panel scale. These were used by
+               the ported component rules but never defined here, so every
+               var(--radius-3xl) resolved to nothing and corners rendered
+               square. */
+            --radius-3xl: 1.5rem;
+            --radius-4xl: 2.5rem;
+        }
+
+        /* Dark mode: ink and paper swap, blue constant */
+        [data-theme="dark"] {
+            --paper: #0A0A0A;
+            --paper-2: #171717;
+            --ink: #FAFAFA;
+            --ink-2: #E5E5E5;
+            --n-50:  #171717;  --n-100: #262626;  --n-200: #404040;
+            --n-300: #525252;  --n-400: #737373;  --n-500: #A3A3A3;
+            --n-600: #D4D4D4;  --n-700: #E5E5E5;  --n-800: #F5F5F5;
+            --n-900: #FAFAFA;  --n-950: #FFFFFF;
+            --border: rgba(255, 255, 255, 0.10);
+            --border-light: rgba(255, 255, 255, 0.18);
+            /* Legacy aliases must be REDECLARED here. A custom property that
+               points at another (--background: var(--paper)) resolves against
+               the value in the scope where it is declared, so aliases left in
+               :root keep their light values even after --paper flips. That is
+               what put white text on a white ground in dark mode. */
+            --text-primary: var(--ink);
+            --text-secondary: var(--n-600);
+            --text-muted: var(--n-500);
+            --accent-subtle: var(--accent-tint);
+            --accent-glow: var(--accent-tint);
+            --accent-warm: var(--accent);
+            --accent-2: var(--accent);
+            --accent-3: var(--accent);
+            --background: var(--paper);
+            --background-alt: var(--paper);
+            --background-dark: var(--ink);
+            --surface: var(--paper);
+            --surface-hover: var(--n-50);
+            --card-bg: var(--paper);
+            --card-bg-solid: var(--paper);
+            --card-hover: var(--n-50);
+        }
+
+        body {
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.55;
+            color: var(--text-primary);
+            background: var(--background);
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a { color: var(--accent-hover); text-decoration: none; transition: color 0.2s ease; }
+        a:hover { color: var(--accent-hover); }
+
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .animate-fade-in { animation: fadeIn 0.4s ease forwards; }
+        .animate-fade-up { animation: fadeInUp 0.4s cubic-bezier(0.16,1,0.3,1) forwards; }
+        .animate-delay-1 { animation-delay: 0.05s; opacity: 0; }
+        .animate-delay-2 { animation-delay: 0.1s; opacity: 0; }
+        .animate-delay-3 { animation-delay: 0.15s; opacity: 0; }
+        .animate-delay-4 { animation-delay: 0.2s; opacity: 0; }
+
+        .grid-bg { position: fixed; inset: 0; background-image: linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.03) 1px, transparent 1px); background-size: 60px 60px; pointer-events: none; z-index: 0; }
+
+        .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
+        .reveal.revealed { opacity: 1; transform: translateY(0); }
+
+        /* Header */
+        .site-header { position: sticky; top: 0; z-index: 100; background: rgba(245,245,247,0.85); backdrop-filter: blur(20px) saturate(1.5); -webkit-backdrop-filter: blur(20px) saturate(1.5); border-bottom: 1px solid var(--border); padding: 0 2rem; }
+        .header-container { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: 0 auto; height: 52px; }
+        .header-logo { font-size: 0.9375rem; font-weight: 600; color: var(--text-primary); text-decoration: none; letter-spacing: -0.02em; display: flex; align-items: center; gap: 0.5rem; }
+        .header-logo:hover { color: var(--text-primary); opacity: 0.8; }
+        .header-nav { display: flex; gap: 0.25rem; }
+        .nav-link { padding: 0.35rem 0.75rem; color: var(--text-muted); font-size: 0.8125rem; font-weight: 400; transition: color 0.2s ease; text-decoration: none; border-radius: var(--radius-sm); }
+        .nav-link:hover { color: var(--text-primary); }
+        .nav-link.active { color: var(--text-primary); font-weight: 500; }
+
+        .main-wrapper { max-width: 1100px; margin: 0 auto; padding: 0 2rem 8rem; position: relative; z-index: 1; }
+
+        /* Hero */
+        .page-hero { text-align: center; padding: 6rem 0 3rem; max-width: 820px; margin: 0 auto; position: relative; }
+        .hero-glow { position: absolute; top: -80px; left: 50%; transform: translateX(-50%); width: 600px; height: 360px; background: radial-gradient(ellipse, var(--accent-glow) 0%, transparent 70%); pointer-events: none; filter: blur(60px); }
+        .page-title { font-size: clamp(2.5rem, 6vw, 4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1.05; margin-bottom: 1.25rem; color: var(--text-primary); position: relative; }
+        .page-subtitle { color: var(--text-secondary); font-size: 1.25rem; font-weight: 400; line-height: 1.5; max-width: 640px; margin: 0 auto 1.75rem; position: relative; }
+        .hero-intro { color: var(--text-secondary); font-size: 1rem; font-weight: 300; line-height: 1.75; max-width: 680px; margin: 0 auto 2rem; position: relative; }
+
+        .credibility-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        .credibility-item {
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            padding: 0 1.25rem;
+            position: relative;
+        }
+        .credibility-item + .credibility-item::before {
+            content: '';
+            position: absolute;
+            left: -1px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 1px;
+            height: 14px;
+            background: var(--border-light);
+        }
+
+        .hero-cta { display: flex; justify-content: center; align-items: center; gap: 1rem; flex-wrap: wrap; position: relative; }
+        .hero-cta .btn-ghost-link {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+        .hero-cta .btn-ghost-link:hover { color: var(--accent); }
+
+        /* Buttons */
+        .btn-primary {
+            display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.75rem;
+            background: var(--accent); color: #ffffff; border: none; border-radius: var(--radius-pill);
+            font-size: 0.875rem; font-weight: 500; cursor: pointer; transition: all 0.2s ease;
+            text-decoration: none; font-family: inherit;
+        }
+        .btn-primary:hover { background: var(--accent-hover); color: #ffffff; transform: translateY(-1px); box-shadow: 0 8px 30px var(--accent-glow); }
+
+        .btn-ghost {
+            display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.8rem 1.75rem;
+            background: transparent; color: var(--text-secondary);
+            border: 1px solid var(--border-light); border-radius: var(--radius-pill);
+            font-size: 0.875rem; font-weight: 400; transition: all 0.2s ease;
+            text-decoration: none; font-family: inherit;
+        }
+        .btn-ghost:hover { color: var(--text-primary); border-color: rgba(0,0,0,0.18); background: rgba(0,0,0,0.03); }
+
+        .btn-link {
+            display: inline-flex; align-items: center; gap: 0.35rem;
+            color: var(--text-muted); font-size: 0.875rem; font-weight: 400;
+            transition: color 0.2s ease; text-decoration: none;
+        }
+        .btn-link:hover { color: var(--accent-hover); }
+
+        /* Section labels and headings */
+        .section-label {
+            font-size: 0.6875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--accent-hover);
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .section-label::before {
+            content: '';
+            width: 16px;
+            height: 1px;
+            background: var(--accent);
+        }
+        .section-heading {
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: var(--text-primary);
+            margin-bottom: 0.75rem;
+            padding-top: 6rem;
+        }
+        .section-body {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            font-weight: 300;
+            line-height: 1.75;
+            max-width: 720px;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Capability cards */
+        .capability-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1.75rem;
+        }
+        .capability-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 1.75rem;
+            transition: all 0.3s ease;
+            color: inherit;
+            text-decoration: none;
+            display: block;
+        }
+        .capability-card:hover {
+            border-color: var(--border-light);
+            background: var(--surface-hover);
+            transform: translateY(-1px);
+            color: inherit;
+            text-decoration: none;
+        }
+        .capability-card h3 { font-size: 1.0625rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.5rem; letter-spacing: -0.01em; }
+        .capability-card p { font-size: 0.875rem; color: var(--text-secondary); line-height: 1.65; font-weight: 300; }
+
+        /* Engagements (proof cards) */
+        .engagement-list {
+            margin-bottom: 1.5rem;
+        }
+        .engagement-item {
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--border);
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+        .engagement-item:first-child { padding-top: 0.5rem; }
+        .engagement-item:last-child { border-bottom: none; }
+        .engagement-client {
+            font-size: 0.6875rem;
+            font-weight: 600;
+            color: var(--accent-hover);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+        .engagement-body h3 {
+            font-size: 1.0625rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.01em;
+        }
+        .engagement-body p {
+            color: var(--text-secondary);
+            font-size: 0.9375rem;
+            font-weight: 300;
+            line-height: 1.65;
+        }
+
+        /* Reviews */
+        .review-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1.75rem 2rem; margin-bottom: 1rem; transition: border-color 0.3s ease; }
+        .review-card:hover { border-color: var(--border-light); }
+        .review-stars { color: var(--accent); font-size: 0.85rem; letter-spacing: 0.05em; display: block; margin-bottom: 0.75rem; }
+        .review-text { color: var(--text-secondary); font-size: 0.95rem; font-weight: 300; line-height: 1.75; margin-bottom: 0.75rem; }
+        .review-attribution { display: flex; flex-direction: column; gap: 0.1rem; }
+        .review-name { font-size: 0.88rem; font-weight: 500; color: var(--text-primary); }
+        .review-project { font-size: 0.8rem; color: var(--text-muted); }
+
+        /* How It Works */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .step-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 1.75rem;
+            transition: border-color 0.3s ease;
+        }
+        .step-card:hover { border-color: var(--border-light); }
+        .step-number {
+            font-size: 0.6875rem;
+            font-weight: 600;
+            color: var(--accent-hover);
+            letter-spacing: 0.06em;
+            margin-bottom: 1rem;
+            font-family: 'Inter', monospace;
+            display: block;
+        }
+        .step-card h3 {
+            font-size: 1.0625rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.01em;
+        }
+        .step-card p {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            font-weight: 300;
+        }
+
+        /* Engagement model blocks */
+        .engagement-blocks {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+        .engagement-block {
+            padding: 1.75rem 2rem;
+        }
+        .engagement-block h3 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.35rem;
+            letter-spacing: -0.01em;
+        }
+        .engagement-block p {
+            color: var(--text-secondary);
+            font-size: 0.9375rem;
+            font-weight: 300;
+            line-height: 1.6;
+        }
+
+        /* CTA Block */
+        .cta-block {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xl);
+            padding: 4rem 3rem;
+            text-align: center;
+            margin: 5rem 0 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-block::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 300px;
+            height: 200px;
+            background: radial-gradient(ellipse, var(--accent-glow) 0%, transparent 70%);
+            pointer-events: none;
+            filter: blur(40px);
+        }
+        .cta-block h2 {
+            font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+            font-weight: 700;
+            letter-spacing: -0.025em;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+        .cta-block .body-text {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            font-weight: 300;
+            line-height: 1.7;
+            margin: 0 auto 2rem;
+            max-width: 640px;
+            position: relative;
+        }
+        .cta-buttons { display: flex; gap: 1rem; justify-content: center; align-items: center; flex-wrap: wrap; position: relative; }
+
+        /* Video section */
+        .video-section { margin-bottom: 4rem; }
+        .video-eyebrow {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--accent);
+            margin-bottom: 0.75rem;
+            display: block;
+            text-align: center;
+        }
+        .video-wrap {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            overflow: hidden;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .video-wrap video, .video-wrap iframe {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            background: #000;
+        }
+
+        /* Video Quote Cards */
+        .video-quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-bottom: 2.5rem; }
+        .video-quote-col { display: flex; flex-direction: column; gap: 0.75rem; }
+        .video-widget-wrap { border-radius: var(--radius-md); overflow: hidden; }
+        .video-quote-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1.25rem; display: flex; flex-direction: column; justify-content: space-between; flex: 1; }
+        .video-quote-card:hover { border-color: var(--border-light); }
+        .video-quote-text { color: var(--text-secondary); font-size: 0.875rem; font-weight: 300; line-height: 1.65; margin-bottom: 0.75rem; font-style: italic; }
+        .video-quote-attribution { display: flex; flex-direction: column; gap: 0.15rem; }
+        .video-quote-name { font-size: 0.8rem; font-weight: 500; color: var(--text-primary); }
+        .video-quote-project { font-size: 0.7rem; color: var(--text-muted); line-height: 1.4; }
+
+        /* Footer */
+        .footer-section { margin-top: 6rem; padding-top: 3rem; border-top: 1px solid var(--border); }
+        .footer-email-main { color: var(--text-secondary); font-size: 0.9375rem; font-weight: 300; margin-bottom: 2.5rem; display: block; }
+        .footer-columns { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2rem; margin-bottom: 2.5rem; }
+        .footer-col h4 { font-size: 0.6875rem; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem; }
+        .footer-col ul { list-style: none; }
+        .footer-col li { margin-bottom: 0.4rem; }
+        .footer-col a { color: var(--text-secondary); font-size: 0.8125rem; font-weight: 300; }
+        .footer-col a:hover { color: var(--accent-hover); }
+        .footer-bottom { padding-top: 1.5rem; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+        .footer-location { color: var(--text-muted); font-size: 0.75rem; font-weight: 300; }
+        .copyright { color: var(--text-muted); font-size: 0.75rem; font-weight: 300; }
+        .footer-status { display: flex; align-items: center; gap: 0.4rem; font-size: 0.6875rem; color: var(--text-muted); font-weight: 400; }
+        .footer-status .dot { width: 6px; height: 6px; background: #22c55e; border-radius: 50%; }
+
+        @media (max-width: 768px) {
+            .header-nav { display: none; }
+            .main-wrapper { padding: 0 1.5rem 6rem; }
+            .page-hero { padding: 4rem 0 2rem; }
+            .page-title { font-size: clamp(2rem, 7vw, 2.75rem); }
+            .page-subtitle { font-size: 1.0625rem; }
+            .credibility-row { gap: 0; }
+            .credibility-item { padding: 0 0.75rem; font-size: 0.8125rem; }
+            .capability-grid { grid-template-columns: 1fr; }
+            .engagement-item { grid-template-columns: 1fr; gap: 0.5rem; }
+            .steps-grid { grid-template-columns: 1fr; }
+            .video-quotes { grid-template-columns: 1fr; }
+            .review-card { padding: 1.25rem 1.5rem; }
+            .footer-columns { grid-template-columns: 1fr 1fr; }
+            .cta-block { padding: 3rem 2rem; }
+            .cta-buttons { flex-direction: column; }
+            .cta-buttons .btn-primary, .cta-buttons .btn-ghost { width: 100%; justify-content: center; }
+            .footer-bottom { flex-direction: column; gap: 0.5rem; align-items: flex-start; }
+        }
+
+        @media (max-width: 480px) {
+            .site-header { padding: 0 1.25rem; }
+            .main-wrapper { padding: 0 1.25rem 4rem; }
+            .footer-columns { grid-template-columns: 1fr; }
+            .cta-block { padding: 2.5rem 1.5rem; }
+            .credibility-item + .credibility-item::before { display: none; }
+            .credibility-row { flex-direction: column; gap: 0.5rem; }
+            .credibility-item { padding: 0; }
+        }
+        @keyframes gradient-shift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, var(--accent), var(--accent-2), var(--accent-3));
+            background-size: 200% 200%;
+            animation: gradient-shift 6s ease infinite;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    
+        /* Apple-style overrides */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif;
+            font-size: 17px;
+            line-height: 1.5;
+        }
+        .hero-headline,
+        h1.display,
+        .page-title,
+        .hero h1 {
+            font-weight: 500;
+            letter-spacing: -0.025em;
+            line-height: 1.05;
+        }
+        h2, .section-heading, .section-label.section-heading {
+            font-weight: 500;
+            letter-spacing: -0.022em;
+            line-height: 1.1;
+        }
+        h3, .card-heading {
+            font-weight: 500;
+            letter-spacing: -0.015em;
+        }
+        .eyebrow {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--accent);
+            letter-spacing: 0;
+            text-transform: none;
+            margin: 0 0 12px;
+        }
+        .sub, .lede, .hero-sub, .page-subtitle {
+            font-size: 1.1875rem;
+            line-height: 1.45;
+            color: var(--text-secondary);
+            font-weight: 400;
+            letter-spacing: -0.005em;
+        }
+        p { font-size: 1.0625rem; line-height: 1.55; }
+
+        /* Pill buttons, no lift, no glow */
+        .btn-primary {
+            background: var(--accent);
+            color: #fff !important;
+            border-radius: 980px;
+            font-weight: 500;
+            box-shadow: none !important;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+        .btn-primary:hover {
+            background: var(--accent-warm, #4ab5ed);
+            transform: none !important;
+            box-shadow: none !important;
+        }
+        .btn-ghost, .btn-secondary {
+            background: transparent;
+            color: var(--accent);
+            border: 1px solid var(--border-light);
+            border-radius: 980px;
+            font-weight: 500;
+            transition: opacity 0.2s ease, background 0.2s ease;
+        }
+        .btn-ghost:hover, .btn-secondary:hover {
+            opacity: 0.75;
+            transform: none !important;
+            background: var(--accent-tint, rgba(0,136,219,0.10));
+            color: var(--accent);
+            border-color: var(--border-light);
+        }
+        .btn-link {
+            color: var(--accent) !important;
+            font-weight: 500;
+        }
+        .btn-link:hover { color: var(--accent-warm, #4ab5ed) !important; opacity: 0.85; }
+
+        /* Cards: soft, no borders, large radius, no shadow on hover */
+        .stage-card, .result-card, .review-card, .capability-card,
+        .step-card, .case-study-card, .featured-card, .video-quote-card,
+        .feature-block, .service-card, .featured-case, .audit-section,
+        .stat-card, .metric-item, .cta-block, .cta-section, .next-step,
+        .engagement-block {
+            background: var(--card-bg, #ffffff);
+            border-radius: 18px;
+            border: 1px solid var(--border);
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+        .stage-card:hover, .result-card:hover, .review-card:hover,
+        .capability-card:hover, .step-card:hover, .case-study-card:hover,
+        .featured-card:hover, .video-quote-card:hover {
+            transform: none !important;
+            box-shadow: none !important;
+            background: var(--background);
+            border-color: var(--border-light);
+        }
+
+        /* Eyebrow / section-label sentence case, no uppercase */
+        .section-label, .stage-number, .step-number, .stage-label,
+        .case-label, .review-stars, .trust-label, .metric-label,
+        .featured-label, .stage-badge, .case-study-meta, .case-study-tags,
+        .review-attribution, .review-project, .footer-col h4 {
+            text-transform: none;
+            letter-spacing: 0;
+        }
+        .section-label {
+            color: var(--accent);
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+        .section-label::before { display: none; }
+
+        /* Body background - flat, no overlays */
+        body::before, body::after { display: none !important; }
+        .grid-bg { display: none !important; }
+
+        /* Footer dark statement */
+        .footer-section, .site-footer {
+            background: var(--background-dark, #1d1d1f);
+            color: #86868b;
+            border-top: none;
+            margin-top: 6rem;
+            padding: 3rem 2rem 2rem;
+            border-radius: 18px 18px 0 0;
+        }
+        .footer-section a, .site-footer a {
+            color: #86868b;
+        }
+        .footer-section a:hover, .site-footer a:hover {
+            color: #ffffff;
+        }
+        .footer-col h4 {
+            color: #ffffff;
+            opacity: 0.75;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+        .footer-email-main, .footer-email-main a {
+            color: #ffffff !important;
+            opacity: 0.95;
+            font-weight: 500;
+        }
+        .footer-location, .copyright, .footer-status {
+            color: #86868b !important;
+        }
+
+        /* Sticky header with backdrop blur */
+        .site-header {
+            background: rgba(245, 245, 247, 0.85) !important;
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            border-bottom: 0.5px solid var(--border);
+        }
+        .site-header::after { display: none !important; }
+        .nav-link {
+            color: var(--text-primary);
+            opacity: 0.85;
+            font-weight: 400;
+        }
+        .nav-link:hover { color: var(--text-primary); opacity: 1; }
+        .nav-link.active { color: var(--text-primary); opacity: 1; font-weight: 500; }
+
+        /* Tech / review tags */
+        .tech-tag, .case-study-tags span, .review-tag {
+            background: var(--accent-tint, rgba(0,136,219,0.10));
+            color: var(--accent);
+            border: none;
+        }
+
+        /* Stat colors */
+        .result-stat, .case-study-stat, .featured-stat, .stat-card .stat,
+        .feature-block .stat, .metric-value, .stat {
+            color: var(--accent) !important;
+            -webkit-text-fill-color: var(--accent) !important;
+            background: none !important;
+            background-clip: unset !important;
+            -webkit-background-clip: unset !important;
+        }
+
+        /* Gradient text - keep blue but quiet animation, no purples */
+                @keyframes gradient-shift-apple { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+        .gradient-text {
+            background: linear-gradient(135deg, #0088DB 0%, #4ab5ed 50%, #0088DB 100%) !important;
+            background-size: 200% 200% !important;
+            animation: gradient-shift-apple 8s ease infinite !important;
+            -webkit-background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+            background-clip: text !important;
+            color: transparent !important;
+        }
+
+        /* ============================================================
+           Studio layer — typography and component grammar applied over the
+           page's existing structure. Tokens-only pass per runbook s3: no
+           markup, no words, no routes changed.
+           ============================================================ */
+        .page-title, .section-heading, .cta-block h2, .footer-email-main,
+        .capability-card h3, .engagement-block h3 {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            letter-spacing: -0.025em;
+        }
+        .page-title {
+            font-weight: 500;
+            letter-spacing: -0.03em;
+            line-height: 1.05;
+        }
+        .section-heading { font-weight: 500; line-height: 1.1; }
+        .cta-block h2 { font-weight: 500; }
+
+        /* Eyebrow: blue dot + label + thin rule (Studio grammar) */
+        .section-label {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            color: var(--ink);
+            gap: 0.85rem;
+        }
+        .section-label::before {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 0 4px var(--accent-tint);
+        }
+        .section-label::after {
+            content: '';
+            width: 40px;
+            height: 1px;
+            background: var(--border-light);
+        }
+        .video-eyebrow {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            letter-spacing: 0.16em;
+            color: var(--ink);
+        }
+
+        /* Cards: Studio's ring-1 + hover lift, generous radius */
+        .capability-card, .engagement-block, .cta-block {
+            border: 0;
+            box-shadow: inset 0 0 0 1px var(--border);
+            border-radius: var(--radius-3xl);
+        }
+        .capability-card:hover { box-shadow: inset 0 0 0 1px var(--border-light); transform: translateY(-2px); }
+        /* The one accent wash the old design carried — Studio kills washes */
+        .cta-block::before, .hero-glow { display: none; }
+        .cta-block { background: var(--n-50); }
+
+        /* Buttons: pill, ink-primary, Studio motion */
+        .btn-primary {
+            border-radius: 999px;
+            background: var(--ink);
+            color: var(--paper);
+            font-weight: 600;
+            transition: transform var(--dur-hover) var(--ease-out), background var(--dur-hover);
+        }
+        .btn-primary:hover { background: var(--n-800); color: var(--paper); transform: translateY(-1px); }
+        .btn-ghost, .btn-ghost-link { border-radius: 999px; font-weight: 600; }
+
+        /* Grayscale imagery, colour on hover — the one flourish */
+        .page-hero img[alt*="Seth Forte"] {
+            filter: grayscale(100%);
+            transition: filter var(--dur-hover) var(--ease-out);
+        }
+        .page-hero img[alt*="Seth Forte"]:hover { filter: grayscale(0%); }
+
+        /* Header sits on paper, not a tinted glass bar */
+        .site-header {
+            background: color-mix(in srgb, var(--paper) 85%, transparent);
+            border-bottom: 1px solid var(--border);
+        }
+        .header-logo {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-weight: 700;
+        }
+        .grid-bg {
+            background-image:
+                linear-gradient(var(--border) 1px, transparent 1px),
+                linear-gradient(90deg, var(--border) 1px, transparent 1px);
+            background-size: 56px 56px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal { opacity: 1; transform: none; transition: none; }
+            .animate-fade-up, .animate-fade-in { animation: none; opacity: 1; }
+            .capability-card:hover, .btn-primary:hover { transform: none; }
+        }
+
+        /* Watch eyebrow: same dot + rule grammar as .section-label */
+        .video-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.85rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        .video-eyebrow::before {
+            content: '';
+            flex: none;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 0 4px var(--accent-tint);
+        }
+        .video-eyebrow::after {
+            content: '';
+            flex: none;
+            width: 40px;
+            height: 1px;
+            background: var(--border-light);
+        }
+
+        /* Senja widget sizes itself to its container; cap it to a portrait frame */
+        .video-widget-wrap {
+            max-width: 320px;
+            width: 100%;
+            aspect-ratio: 9 / 14;
+            position: relative;
+            border-radius: var(--radius-3xl);
+            overflow: hidden;
+            background: var(--n-50);
+            box-shadow: inset 0 0 0 1px var(--border);
+        }
+        .video-widget-wrap .senja-embed {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        
+        /* A primary button must not depend on --ink/--paper together: both flip
+           in dark mode, which produced white text on a white pill. Pin the pair
+           per theme so foreground and background can never invert in step. */
+        .btn-primary,
+        .main-wrapper .btn-primary,
+        .cta-buttons .btn-primary {
+            background: #0A0A0A !important;
+            color: #FFFFFF !important;
+        }
+        .btn-primary:hover,
+        .main-wrapper .btn-primary:hover,
+        .cta-buttons .btn-primary:hover {
+            background: #262626 !important;
+            color: #FFFFFF !important;
+        }
+        [data-theme="dark"] .btn-primary,
+        [data-theme="dark"] .main-wrapper .btn-primary,
+        [data-theme="dark"] .cta-buttons .btn-primary {
+            background: #FAFAFA !important;
+            color: #0A0A0A !important;
+        }
+        [data-theme="dark"] .btn-primary:hover,
+        [data-theme="dark"] .main-wrapper .btn-primary:hover,
+        [data-theme="dark"] .cta-buttons .btn-primary:hover {
+            background: #FFFFFF !important;
+            color: #0A0A0A !important;
+        }
+        /* The accent-ground button (hero CTA) keeps white text in both themes;
+           #0077C4 clears 4.73:1 against white. */
+        .hero-cta .btn-primary,
+        .panel-pointer .btn-primary,
+        [data-theme="dark"] .hero-cta .btn-primary,
+        [data-theme="dark"] .panel-pointer .btn-primary {
+            background: var(--accent-strong, #0077C4) !important;
+            color: #FFFFFF !important;
+        }
+        .hero-cta .btn-primary:hover,
+        .panel-pointer .btn-primary:hover,
+        [data-theme="dark"] .hero-cta .btn-primary:hover,
+        [data-theme="dark"] .panel-pointer .btn-primary:hover {
+            background: var(--accent-deep, #0070B8) !important;
+            color: #FFFFFF !important;
+        }
+        
+        /* ---------- Cinematic hero (same mechanics as the homepage) ---------- */
+        .page-hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            background: #0A0A0A;
+            /* full-bleed out of the max-width wrapper */
+            width: 100vw;
+            margin-left: calc(50% - 50vw);
+            margin-right: calc(50% - 50vw);
+            max-width: 100vw;
+            padding: 8rem 2rem 5rem !important;
+        }
+        .page-hero > *:not(.hero-video-layer) {
+            max-width: 820px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .hero-video-layer {
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            overflow: hidden;
+        }
+        .hero-video-layer video,
+        .hero-video-layer img.hero-poster-fallback {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: var(--hero-focus, 50%) center;
+        }
+        .hero-video-layer img.hero-poster-fallback { --hero-focus: 43%; }
+        .hero-video-layer::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(180deg, rgba(10,10,10,0.62) 0%, rgba(10,10,10,0.72) 55%, rgba(10,10,10,0.92) 100%);
+        }
+        /* Text on the dark zone reads light in BOTH themes */
+        .page-hero .page-title,
+        .page-hero .page-subtitle,
+        .page-hero .hero-intro,
+        .page-hero .credibility-item,
+        [data-theme="dark"] .page-hero .page-title,
+        [data-theme="dark"] .page-hero .page-subtitle,
+        [data-theme="dark"] .page-hero .hero-intro,
+        [data-theme="dark"] .page-hero .credibility-item {
+            color: #FFFFFF !important;
+            -webkit-text-fill-color: #FFFFFF !important;
+        }
+        .page-hero .page-subtitle,
+        [data-theme="dark"] .page-hero .page-subtitle { color: rgba(255,255,255,0.86) !important; -webkit-text-fill-color: rgba(255,255,255,0.86) !important; }
+        .page-hero .hero-intro,
+        [data-theme="dark"] .page-hero .hero-intro { color: rgba(255,255,255,0.72) !important; -webkit-text-fill-color: rgba(255,255,255,0.72) !important; }
+        .page-hero .credibility-item,
+        [data-theme="dark"] .page-hero .credibility-item { color: rgba(255,255,255,0.80) !important; -webkit-text-fill-color: rgba(255,255,255,0.80) !important; }
+        /* the accent word keeps the accent, just brightened for the dark ground */
+        .page-hero .page-title .gradient-text,
+        [data-theme="dark"] .page-hero .page-title .gradient-text {
+            color: #4FB8F0 !important;
+            -webkit-text-fill-color: #4FB8F0 !important;
+            background: none !important;
+        }
+        .page-hero .btn-ghost-link,
+        [data-theme="dark"] .page-hero .btn-ghost-link { color: #FFFFFF !important; }
+        .page-hero img[alt*="Seth Forte"] { filter: none !important; border-color: rgba(255,255,255,0.28) !important; }
+        @media (max-width: 768px) {
+            .page-hero { padding: 6rem 1.5rem 4rem !important; }
+            .hero-video-layer video { display: none; }
+        }
+        
+        /* ============================================================
+           Sticky header — one definition, every page. Overrides the older
+           .site-header rules further up (including an !important one with a
+           hardcoded light background that ignored dark mode).
+           ============================================================ */
+        .site-header {
+            position: sticky !important;
+            top: 0;
+            left: 0; right: 0;
+            z-index: 60;
+            padding: 0.9rem 0 !important;
+            background: transparent !important;
+            border-bottom: 1px solid transparent !important;
+            -webkit-backdrop-filter: none;
+            backdrop-filter: none;
+            transition: background var(--dur-hover, 180ms) ease,
+                        border-color var(--dur-hover, 180ms) ease;
+        }
+        .site-header::after { display: none !important; }
+
+        /* On the pane: earn a background so links stay readable over content */
+        .site-header.is-stuck {
+            background: color-mix(in srgb, var(--paper) 88%, transparent) !important;
+            -webkit-backdrop-filter: blur(16px);
+            backdrop-filter: blur(16px);
+            border-bottom-color: var(--border) !important;
+        }
+        /* Fallback for browsers without color-mix */
+        @supports not (background: color-mix(in srgb, #fff 50%, transparent)) {
+            .site-header.is-stuck { background: var(--paper) !important; }
+        }
+
+        .site-header .header-container {
+            max-width: var(--max-content, 1120px);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            height: auto;
+        }
+        @media (min-width: 640px) {
+            .site-header .header-container { padding: 0 2rem; }
+        }
+
+        /* Over a dark hero the links read light; on the pane they read ink. */
+        .site-header .header-logo {
+            color: #FFFFFF;
+            font-family: var(--font-display, inherit);
+            font-variation-settings: var(--font-display-vars, normal);
+            font-weight: 700;
+            font-size: 1.125rem;
+            letter-spacing: -0.02em;
+            text-decoration: none;
+            opacity: 1;
+        }
+        .site-header .nav-link {
+            color: rgba(255,255,255,0.78);
+            padding: 0.5rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            opacity: 1;
+            text-decoration: none;
+            transition: color 180ms ease, background 180ms ease;
+        }
+        .site-header .nav-link:hover,
+        .site-header .nav-link.active {
+            color: #FFFFFF;
+            background: rgba(255,255,255,0.10);
+        }
+        .site-header.is-stuck .header-logo { color: var(--ink) !important; }
+        .site-header.is-stuck .nav-link { color: var(--n-600) !important; }
+        .site-header.is-stuck .nav-link:hover,
+        .site-header.is-stuck .nav-link.active {
+            color: var(--ink) !important;
+            background: var(--n-100) !important;
+        }
+        .site-header.is-stuck #hamburger span { background: var(--ink); }
+        .site-header #hamburger span { background: #FFFFFF; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .site-header { transition: none; }
+        }
+
+        /* The header is a sibling BEFORE <main>, so pull the full-bleed hero up
+           beneath it — same trick the homepage uses — letting the dark zone run
+           the full height with the transparent header floating over it. */
+        .site-header { margin-bottom: -5.25rem; }
+        .main-wrapper { padding-top: 0 !important; }
+        .page-hero.has-video { padding-top: 9rem !important; }
+        @media (max-width: 768px) {
+            .site-header { margin-bottom: -4.5rem; }
+            .page-hero.has-video { padding-top: 7.5rem !important; }
+        }
+        
+        /* The legacy footer painted itself with --background-dark and hardcoded
+           its text to #86868b / #ffffff. That alias maps to --ink, which turns
+           near-WHITE in dark mode, so the footer went light while its text
+           stayed light: white on white. Pin the footer's own pair per theme. */
+        .footer-section, .site-footer {
+            background: #0A0A0A !important;
+            color: #A3A3A3 !important;
+        }
+        .footer-section a, .site-footer a,
+        .footer-col a, .footer-section .footer-email-main {
+            color: #A3A3A3 !important;
+        }
+        .footer-section a:hover, .site-footer a:hover,
+        .footer-col a:hover, .footer-section .footer-email-main:hover {
+            color: #FFFFFF !important;
+        }
+        .footer-col h4, .footer-section h4 { color: #FFFFFF !important; }
+        .footer-location, .copyright { color: #A3A3A3 !important; }
+        [data-theme="dark"] .footer-section,
+        [data-theme="dark"] .site-footer {
+            background: #050505 !important;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
+        }
+        
+        /* #0088DB is 3.79:1 on white — below AA for normal text. Accent-coloured
+           TEXT and ghost-button borders use the darker #0077C4 (4.73:1). The
+           accent itself is unchanged where it is a large graphic element. */
+        .btn-ghost, .btn-ghost-link, .btn-link,
+        .review-stars, .case-study-stat, .result-stat, .featured-stat,
+        .writing-preview-cta, .read-link {
+            color: var(--accent-strong, #0077C4) !important;
+        }
+        [data-theme="dark"] .btn-ghost,
+        [data-theme="dark"] .btn-ghost-link,
+        [data-theme="dark"] .btn-link,
+        [data-theme="dark"] .review-stars,
+        [data-theme="dark"] .case-study-stat,
+        [data-theme="dark"] .result-stat,
+        [data-theme="dark"] .featured-stat,
+        [data-theme="dark"] .writing-preview-cta,
+        [data-theme="dark"] .read-link {
+            color: #4FB8F0 !important;
+        }
+        
+        /* The Trusted By ribbon is an ink card in both themes, so its contents
+           must stay light — --n-500/--ink flip and inverted it to grey-on-white
+           in dark mode. Same class of bug as the footer. */
+        .trust-section { background: #0A0A0A !important; }
+        [data-theme="dark"] .trust-section {
+            background: #050505 !important;
+            box-shadow: inset 0 0 0 1px rgba(255,255,255,0.10);
+        }
+        .trust-section .trust-label,
+        [data-theme="dark"] .trust-section .trust-label { color: #FFFFFF !important; }
+        .carousel-item,
+        [data-theme="dark"] .carousel-item { color: #D4D4D4 !important; }
+        .carousel-item:hover,
+        [data-theme="dark"] .carousel-item:hover { color: #4FB8F0 !important; }
+        .featured-in,
+        [data-theme="dark"] .featured-in { color: #D4D4D4 !important; }
+        .featured-in a,
+        [data-theme="dark"] .featured-in a { color: #FFFFFF !important; }
+
+        /* Near-misses on their own grounds: nudge to clear AA outright. */
+        .results-preview-stat { color: var(--accent-strong, #0077C4) !important; }
+        [data-theme="dark"] .results-preview-stat { color: #4FB8F0 !important; }
+        .hero-cta .btn-ghost, .hero-cta .btn-ghost:link { color: #FFFFFF !important; }
+        .review-tag { background: rgba(0,119,196,0.14) !important; color: #005E9E !important; }
+        [data-theme="dark"] .review-tag { background: rgba(79,184,240,0.16) !important; color: #7FCCF5 !important; }
+        .step-number { color: #4FB8F0 !important; }
+        
+        /* Final contrast pass — each of these was measured failing AA on its
+           own painted ground, in the theme noted. */
+
+        /* .featured-in outside the ink ribbon sits on paper, so the light
+           treatment above inverted it. Scope the light colour to the ribbon. */
+        .featured-in { color: var(--n-600) !important; }
+        .featured-in a { color: var(--ink) !important; }
+        .trust-section .featured-in,
+        [data-theme="dark"] .trust-section .featured-in { color: #D4D4D4 !important; }
+        .trust-section .featured-in a,
+        [data-theme="dark"] .trust-section .featured-in a { color: #FFFFFF !important; }
+
+        /* Step numerals and small accent labels: darker accent on paper,
+           brighter on ink. */
+        .step-number, .stage-number, .capability-tag, .featured-card-link,
+        .category-eyebrow, .view-all-link, .case-label {
+            color: var(--accent-strong, #0077C4) !important;
+        }
+        [data-theme="dark"] .step-number,
+        [data-theme="dark"] .stage-number,
+        [data-theme="dark"] .capability-tag,
+        [data-theme="dark"] .featured-card-link,
+        [data-theme="dark"] .category-eyebrow,
+        [data-theme="dark"] .view-all-link,
+        [data-theme="dark"] .case-label {
+            color: #4FB8F0 !important;
+        }
+        /* On its own tinted ground the accent needs to go one step darker
+           still to clear AA (measured 4.02 at #0077C4). */
+        .capability-tag {
+            background: rgba(0,119,196,0.10) !important;
+            color: #00568F !important;
+        }
+        [data-theme="dark"] .capability-tag { background: rgba(79,184,240,0.16) !important; }
+
+        /* Body links in dark mode: #0077C4 is too dark on ink. */
+        [data-theme="dark"] a { color: #4FB8F0; }
+        [data-theme="dark"] a:hover { color: #7FCCF5; }
+        
+        /* ---------- Hamburger: visible on every ground ----------
+           hamburger.js styles .hamburger-btn with var(--background) +
+           var(--text-primary), which over the dark hero video resolves to
+           near-white on near-white — the button was invisible. Give it the same
+           chip treatment the theme toggle got. */
+        html[data-studio] .hamburger-btn {
+            background: rgba(10,10,10,0.45) !important;
+            border: 1px solid rgba(255,255,255,0.28) !important;
+            color: #FFFFFF !important;
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+            top: 1.05rem !important;
+            width: 36px !important;
+            height: 36px !important;
+        }
+        /* Off the dark hero the chip flips to match the pane it sits on. */
+        html[data-studio] body.past-hero .hamburger-btn {
+            background: rgba(255,255,255,0.82) !important;
+            border-color: rgba(10,10,10,0.14) !important;
+            color: var(--ink) !important;
+        }
+        html[data-studio][data-theme="dark"] body.past-hero .hamburger-btn {
+            background: rgba(23,23,23,0.86) !important;
+            border-color: rgba(255,255,255,0.20) !important;
+            color: var(--ink) !important;
+        }
+        /* Overlay + close button in Studio tokens, readable in both themes */
+        html[data-studio] .hamburger-overlay { background: var(--paper) !important; }
+        html[data-studio] .hamburger-overlay a { color: var(--ink) !important; opacity: 1; }
+        html[data-studio] .hamburger-overlay a *,
+        html[data-studio] .hamburger-overlay a span {
+            color: var(--ink) !important;
+            -webkit-text-fill-color: var(--ink) !important;
+        }
+        html[data-studio] .hamburger-overlay a:hover,
+        html[data-studio] .hamburger-overlay a.active {
+            color: var(--accent-strong, #0077C4) !important;
+        }
+        html[data-studio][data-theme="dark"] .hamburger-overlay a:hover,
+        html[data-studio][data-theme="dark"] .hamburger-overlay a.active {
+            color: #4FB8F0 !important;
+        }
+        html[data-studio] .hamburger-close {
+            background: var(--n-100) !important;
+            border: 1px solid var(--border-light) !important;
+            color: var(--ink) !important;
+        }
+        
+
+        /* ============================================================
+           HERO + HEADER — one definition, identical on every page.
+           Matches the homepage: the sticky header floats transparently over a
+           full-bleed dark video zone, then earns a paper background once the
+           pane scrolls under it. Do not add per-page overrides; edit here.
+           ============================================================ */
+
+        /* The wrapper stops constraining width; each child gets its own column
+           back, so the hero alone can run edge to edge. */
+        .main-wrapper {
+            max-width: none !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            padding-top: 0 !important;
+        }
+        .main-wrapper > *:not(.page-hero-zone) {
+            max-width: 1100px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 2rem;
+            padding-right: 2rem;
+            box-sizing: border-box;
+        }
+
+        /* Hero pulled up under the sticky header so the dark zone reaches
+           behind the nav — otherwise white links land on the white pane. */
+        .site-header { margin-bottom: -5.5rem !important; }
+
+        .page-hero-zone {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            box-sizing: border-box;
+            width: 100% !important;
+            max-width: none !important;
+            margin: 0 !important;
+            background: #0A0A0A;
+            padding: 10rem 2rem 5rem !important;
+        }
+        /* Content sits in the reading column; the video layer does not. */
+        .page-hero-zone > *:not(.hero-video-layer) {
+            position: relative;
+            z-index: 2;
+            max-width: 1100px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .page-hero-zone > .hero-video-layer {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            max-width: none !important;
+            width: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: hidden;
+        }
+        .page-hero-zone .hero-video-layer video,
+        .page-hero-zone .hero-video-layer img.hero-poster-fallback {
+            position: absolute;
+            inset: 0;
+            width: 100% !important;
+            max-width: none !important;
+            height: 100% !important;
+            margin: 0 !important;
+            border-radius: 0 !important;
+            object-fit: cover;
+            object-position: var(--hero-focus, 50%) center;
+        }
+        .page-hero-zone .hero-video-layer img.hero-poster-fallback { --hero-focus: 43%; }
+        .page-hero-zone .hero-video-layer::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(90deg, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.80) 45%, rgba(10,10,10,0.62) 100%),
+                linear-gradient(to bottom, rgba(10,10,10,0.34) 0%, rgba(10,10,10,0) 34%, rgba(10,10,10,0.30) 74%, #0A0A0A 100%);
+        }
+
+        /* Everything in the dark zone reads light, in BOTH themes. */
+        .page-hero-zone .page-title, .page-hero-zone h1,
+        .page-hero-zone .article-title, .page-hero-zone .case-title,
+        [data-theme="dark"] .page-hero-zone .page-title,
+        [data-theme="dark"] .page-hero-zone h1,
+        [data-theme="dark"] .page-hero-zone .article-title,
+        [data-theme="dark"] .page-hero-zone .case-title {
+            color: #FFFFFF !important;
+            -webkit-text-fill-color: #FFFFFF !important;
+            padding-top: 0 !important;
+        }
+        .page-hero-zone .page-subtitle, .page-hero-zone .page-intro,
+        .page-hero-zone .case-subtitle, .page-hero-zone .hero-intro,
+        [data-theme="dark"] .page-hero-zone .page-subtitle,
+        [data-theme="dark"] .page-hero-zone .page-intro,
+        [data-theme="dark"] .page-hero-zone .case-subtitle,
+        [data-theme="dark"] .page-hero-zone .hero-intro {
+            color: rgba(255,255,255,0.92) !important;
+            -webkit-text-fill-color: rgba(255,255,255,0.92) !important;
+        }
+        .page-hero-zone .article-meta,
+        [data-theme="dark"] .page-hero-zone .article-meta { color: rgba(255,255,255,0.86) !important; }
+        .page-hero-zone .section-label, .page-hero-zone .eyebrow,
+        [data-theme="dark"] .page-hero-zone .section-label,
+        [data-theme="dark"] .page-hero-zone .eyebrow { color: #FFFFFF !important; }
+        .page-hero-zone .section-label::after,
+        .page-hero-zone .eyebrow::after { background: rgba(255,255,255,0.28) !important; }
+        .page-hero-zone .gradient-text,
+        .page-hero-zone .case-eyebrow,
+        [data-theme="dark"] .page-hero-zone .gradient-text,
+        [data-theme="dark"] .page-hero-zone .case-eyebrow {
+            color: #4FB8F0 !important;
+            -webkit-text-fill-color: #4FB8F0 !important;
+            background: none !important;
+        }
+        .page-hero-zone .back-link, .page-hero-zone .btn-ghost-link,
+        [data-theme="dark"] .page-hero-zone .back-link,
+        [data-theme="dark"] .page-hero-zone .btn-ghost-link {
+            color: rgba(255,255,255,0.92) !important;
+            display: inline-block;
+            margin-bottom: 1.25rem;
+        }
+        .page-hero-zone .btn-ghost {
+            color: #FFFFFF !important;
+            border-color: rgba(255,255,255,0.30) !important;
+            background: transparent !important;
+        }
+        .page-hero-zone .credibility-item,
+        [data-theme="dark"] .page-hero-zone .credibility-item { color: rgba(255,255,255,0.92) !important; }
+        .page-hero-zone .case-capability-tag {
+            background: rgba(255,255,255,0.14) !important;
+            color: #FFFFFF !important;
+        }
+        /* Anchor chips / pills sitting in the hero */
+        .page-hero-zone .jump-link, .page-hero-zone .anchor-nav a {
+            background: rgba(255,255,255,0.92) !important;
+            color: #0A0A0A !important;
+            border-color: transparent !important;
+        }
+
+        /* Nav over the dark zone reads light; the shared header script flips
+           .is-stuck once the pane arrives. */
+        .site-header:not(.is-stuck) .header-logo { color: #FFFFFF !important; }
+        .site-header:not(.is-stuck) .nav-link { color: rgba(255,255,255,0.82) !important; }
+        .site-header:not(.is-stuck) .nav-link:hover,
+        .site-header:not(.is-stuck) .nav-link.active {
+            color: #FFFFFF !important;
+            background: rgba(255,255,255,0.12) !important;
+        }
+
+        /* Mobile: full-width background layer, stacked (Pass 8 treatment) */
+        @media (max-width: 900px) {
+            .page-hero-zone .hero-video-layer video,
+            .page-hero-zone .hero-video-layer img.hero-poster-fallback {
+                --hero-focus: 50%;
+                opacity: 0.55;
+            }
+            .page-hero-zone .hero-video-layer::after {
+                background: linear-gradient(180deg,
+                    rgba(10,10,10,0.86) 0%, rgba(10,10,10,0.62) 38%,
+                    rgba(10,10,10,0.78) 72%, #0A0A0A 100%);
+            }
+        }
+        @media (max-width: 768px) {
+            .site-header { margin-bottom: -4.75rem !important; }
+            .page-hero-zone { padding: 8rem 1.5rem 3.5rem !important; }
+            .main-wrapper > *:not(.page-hero-zone) { padding-left: 1.5rem; padding-right: 1.5rem; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .page-hero-zone .hero-video-layer video { display: none; }
+        }
+        
+        /* The poster <img> and the <video> were both painting at 0.55 opacity,
+           so they blended into a washed-out still instead of showing motion.
+           The poster is a first-paint placeholder only: once the video has
+           frames, it is hidden outright. */
+        .hero-video-layer img.hero-poster-fallback { z-index: 0; }
+        .hero-video-layer video { z-index: 1; }
+        .hero-video-layer.video-live img.hero-poster-fallback { opacity: 0 !important; }
+        /* keep the ambient dimming: the copy sits on top of this */
+        .hero-video-layer.video-live video { opacity: 0.72 !important; }
+        @media (max-width: 900px) {
+            .hero-video-layer.video-live video { opacity: 0.50 !important; }
+        }
+        @media (max-width: 768px) {
+            .hero-video-layer video { display: none; }
+        }
+
+        /* ============================================================
+           HERO ZONE REBUILD (spec 2026-07-30)
+           ============================================================ */
+        .hero-zone {
+          position: relative;
+          background:
+            radial-gradient(ellipse 900px 600px at 15% 20%, rgba(74,181,237,0.18), transparent 60%),
+            radial-gradient(ellipse 700px 500px at 90% 90%, rgba(0,136,219,0.10), transparent 60%),
+            #0A0A0A;
+          color: #FFFFFF;
+          overflow: hidden;
+          padding-bottom: 3rem;
+        }
+        main.hero-follows {
+          margin-top: 0;
+          padding-top: 0;
+          border-top-left-radius: 0;
+          border-top-right-radius: 0;
+        }
+        main.hero-follows::before { display: none; }
+
+        .hero-zone .hero-video {
+          position: absolute;
+          top: 0; left: 0;
+          width: 100%; height: 100%;
+          object-fit: cover;
+          object-position: center bottom;
+          z-index: 0;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .hero-zone .hero-video { display: none; }
+        }
+
+        .hero-video-tint {
+          position: absolute;
+          inset: 0;
+          background: rgba(0, 0, 0, 0.28);
+          z-index: 1;
+          pointer-events: none;
+        }
+
+        .hero-overlay {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+          z-index: 1;
+        }
+        .hero-overlay-btm {
+          background: linear-gradient(180deg, transparent 70%, rgba(10,10,10,0.55) 88%, #FFFFFF 100%);
+        }
+        [data-theme="dark"] .hero-overlay-btm {
+          background: linear-gradient(180deg, transparent 70%, rgba(10,10,10,0.4) 88%, #0A0A0A 100%);
+        }
+
+        .hero-nav {
+          position: sticky;
+          top: 0;
+          z-index: 40;
+          padding: 1.15rem 0;
+          background: transparent !important;
+          -webkit-backdrop-filter: none !important;
+          backdrop-filter: none !important;
+          border-bottom: 1px solid transparent !important;
+          transition: background 0.2s ease, border-color 0.2s ease;
+        }
+        .hero-nav.is-scrolled {
+          background: rgba(10, 10, 10, 0.82) !important;
+          -webkit-backdrop-filter: saturate(180%) blur(20px) !important;
+          backdrop-filter: saturate(180%) blur(20px) !important;
+          border-bottom-color: rgba(255,255,255,0.08) !important;
+        }
+        .hero-nav .logo img { filter: brightness(0) invert(1); }
+
+        .hero-content {
+          position: relative;
+          z-index: 20;
+          padding: 6rem 0 3rem;
+        }
+
+        /* ===== HERO PARITY (inner pages match homepage) ===== */
+        /* The homepage headline is .hero-headline; inner pages use .page-title
+           / .article-title / .case-title inside the same .hero-zone. They were
+           set at a different size, weight and -- critically -- coloured with
+           var(--text-primary), which flips to near-black in light mode while
+           the hero pane stays #0A0A0A. Result: dark-on-dark. Everything below
+           is stated without a [data-theme] prefix so it holds in both themes. */
+
+        /* --- 1. Headline matches the homepage spec exactly --- */
+        .hero-zone .page-title,
+        .hero-zone .article-title,
+        .hero-zone .case-title,
+        .hero-zone h1 {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-weight: 500;
+            letter-spacing: -0.03em;
+            line-height: 1.05;
+            font-size: clamp(2.25rem, 6vw, 4.5rem);
+            margin: 0 auto 1.5rem;
+            max-width: 20ch;
+            color: #FFFFFF !important;
+            -webkit-text-fill-color: #FFFFFF !important;
+        }
+
+        /* --- 2. Sub/intro matches the homepage .hero-sub --- */
+        .hero-zone .hero-intro,
+        .hero-zone .page-subtitle,
+        .hero-zone .page-intro,
+        .hero-zone .case-subtitle,
+        .hero-zone .hero-sub {
+            font-size: var(--text-xl);
+            font-weight: 400;
+            line-height: 1.6;
+            max-width: 60ch;
+            margin-left: auto;
+            margin-right: auto;
+            color: rgba(255,255,255,0.92) !important;
+            -webkit-text-fill-color: rgba(255,255,255,0.92) !important;
+        }
+
+        /* --- 3. Supporting text on the dark pane stays light in both themes --- */
+        .hero-zone .article-meta,
+        .hero-zone .credibility-item,
+        .hero-zone .back-link,
+        .hero-zone .btn-ghost-link,
+        .hero-zone .case-meta {
+            color: rgba(255,255,255,0.86) !important;
+            -webkit-text-fill-color: rgba(255,255,255,0.86) !important;
+        }
+
+        /* --- 4. Eyebrow: dot + label + trailing rule, centred, matching the
+               homepage .hero-eyebrow. Only styles an eyebrow already present
+               in the markup -- none is injected. --- */
+        .hero-zone .section-label,
+        .hero-zone .eyebrow,
+        .hero-zone .case-eyebrow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.85rem;
+            margin: 0 auto 1.5rem;
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-size: var(--text-xs);
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            line-height: 1.2;
+            color: #FAFAFA !important;
+            -webkit-text-fill-color: #FAFAFA !important;
+        }
+        .hero-zone .section-label::before,
+        .hero-zone .eyebrow::before,
+        .hero-zone .case-eyebrow::before {
+            content: "";
+            flex: none;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 0 4px var(--accent-tint);
+        }
+        /* replace the old left-aligned accent bar with the homepage's rule */
+        .hero-zone .section-label::after,
+        .hero-zone .eyebrow::after,
+        .hero-zone .case-eyebrow::after {
+            content: "";
+            flex: none;
+            width: 40px;
+            height: 1px;
+            background: rgba(255,255,255,0.28) !important;
+        }
+
+        /* --- 5. The accent phrase keeps the homepage gradient --- */
+        .hero-zone .gradient-text {
+            background: linear-gradient(120deg, var(--accent) 0%, #5BC0FF 100%) !important;
+            -webkit-background-clip: text !important;
+            background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+            color: transparent !important;
+            display: inline-block;
+        }
+
+        /* --- 6. Links in the hero read light in both themes --- */
+        .hero-zone a:not(.btn-primary):not(.btn-ghost) {
+            color: #FFFFFF;
+        }
+        .hero-zone .btn-ghost {
+            color: #FFFFFF !important;
+            border-color: rgba(255,255,255,0.30) !important;
+            background: transparent !important;
+        }
+
+        /* --- 7. Vertical rhythm: give inner heroes a real stage so they read
+               as the same system as the homepage's tall cinematic pane. --- */
+        .hero-zone .hero-content {
+            padding-top: 7rem;
+            padding-bottom: 4.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-zone .page-title,
+            .hero-zone .article-title,
+            .hero-zone .case-title,
+            .hero-zone h1 {
+                font-size: clamp(2rem, 8.5vw, 2.75rem);
+                max-width: 100%;
+            }
+            .hero-zone .hero-intro,
+            .hero-zone .page-subtitle,
+            .hero-zone .page-intro,
+            .hero-zone .case-subtitle,
+            .hero-zone .hero-sub {
+                font-size: var(--text-base);
+                max-width: 100%;
+            }
+            .hero-zone .hero-content {
+                padding-top: 5.5rem;
+                padding-bottom: 3.25rem;
+            }
+            .hero-zone .section-label,
+            .hero-zone .eyebrow,
+            .hero-zone .case-eyebrow {
+                font-size: 0.7rem;
+                letter-spacing: 0.14em;
+            }
+        }
+        /* ===== END HERO PARITY ===== */
+
+        .hero-content-inner {
+          max-width: 960px;
+          margin: 0 auto;
+          padding: 0 1.5rem;
+          text-align: center;
+        }
+        .hero-zone .hero-cta { justify-content: center; }
+        .hero-zone .hero-sub { margin-left: auto; margin-right: auto; }
+
+        /* Hero contrast: everything inside the dark hero reads light in BOTH themes. */
+        .hero-zone,
+        .hero-zone h1, .hero-zone h2, .hero-zone h3,
+        .hero-zone p, .hero-zone .page-title, .hero-zone .page-subtitle,
+        .hero-zone .hero-h1, .hero-zone .hero-headline, .hero-zone .hero-sub,
+        .hero-zone .hero-intro, .hero-zone .hero-eyebrow, .hero-zone .section-label,
+        [data-theme="dark"] .hero-zone,
+        [data-theme="dark"] .hero-zone h1, [data-theme="dark"] .hero-zone h2,
+        [data-theme="dark"] .hero-zone p, [data-theme="dark"] .hero-zone .page-title {
+            color: #FFFFFF !important;
+            -webkit-text-fill-color: #FFFFFF !important;
+        }
+        .hero-zone .hero-sub,
+        .hero-zone .page-subtitle,
+        .hero-zone .hero-intro {
+            color: rgba(255,255,255,0.76) !important;
+            -webkit-text-fill-color: rgba(255,255,255,0.76) !important;
+        }
+        .hero-zone .gradient-text,
+        .hero-zone .page-title > .gradient-text:only-child,
+        [data-theme="dark"] .hero-zone .gradient-text {
+            color: #4FB8F0 !important;
+            -webkit-text-fill-color: #4FB8F0 !important;
+            background: none !important;
+            background-image: none !important;
+        }
+        .hero-zone .back-link,
+        .hero-zone .btn-ghost-link,
+        .hero-zone .btn-ghost,
+        [data-theme="dark"] .hero-zone .back-link,
+        [data-theme="dark"] .hero-zone .btn-ghost-link,
+        [data-theme="dark"] .hero-zone .btn-ghost {
+            color: rgba(255,255,255,0.80) !important;
+            border-color: rgba(255,255,255,0.30) !important;
+        }
+        .hero-zone .credibility-item,
+        [data-theme="dark"] .hero-zone .credibility-item {
+            color: rgba(255,255,255,0.80) !important;
+        }
+        /* Hero contrast: catch-all for any interactive element inside the hero
+           (pill-nav, anchor pills, chips, plain <a>) — read light on dark. */
+        .hero-zone a,
+        [data-theme="dark"] .hero-zone a {
+            color: rgba(255,255,255,0.85) !important;
+        }
+        .hero-zone a:hover,
+        [data-theme="dark"] .hero-zone a:hover {
+            color: #FFFFFF !important;
+        }
+        .hero-zone .pill-link,
+        .hero-zone .anchor-pill,
+        .hero-zone .chip,
+        [data-theme="dark"] .hero-zone .pill-link,
+        [data-theme="dark"] .hero-zone .anchor-pill,
+        [data-theme="dark"] .hero-zone .chip {
+            color: rgba(255,255,255,0.80) !important;
+            border-color: rgba(255,255,255,0.24) !important;
+            background: rgba(255,255,255,0.04) !important;
+        }
+        .hero-zone .pill-link:hover,
+        .hero-zone .anchor-pill:hover,
+        .hero-zone .chip:hover,
+        [data-theme="dark"] .hero-zone .pill-link:hover,
+        [data-theme="dark"] .hero-zone .anchor-pill:hover,
+        [data-theme="dark"] .hero-zone .chip:hover {
+            color: #FFFFFF !important;
+            border-color: rgba(255,255,255,0.4) !important;
+            background: rgba(255,255,255,0.08) !important;
+        }
+        .hero-zone .btn-link,
+        [data-theme="dark"] .hero-zone .btn-link {
+            color: rgba(255,255,255,0.85) !important;
+        }
+        .hero-zone .btn-link:hover,
+        [data-theme="dark"] .hero-zone .btn-link:hover {
+            color: #FFFFFF !important;
+            text-decoration: underline;
+        }
+
+        /* ============================================================
+           Video testimonials — every client video, directly under the
+           hero. Mixed sources (Senja widgets, native mp4 served from
+           launchforte.com, HeyGen iframe) normalised to one card shape.
+           ============================================================ */
+        .testimonial-video-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem 1.75rem;
+            margin-bottom: 2.5rem;
+        }
+        .testimonial-video {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+        }
+        .testimonial-video-media {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .testimonial-video-media video {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            border-radius: var(--radius-lg, 16px);
+            border: 1px solid var(--border);
+            background: #000;
+            display: block;
+        }
+        /* Matt's clip is shot vertical — give it a portrait box, capped
+           narrower so it doesn't tower over the landscape cards beside it. */
+        .testimonial-video-portrait { max-width: 320px; }
+        .testimonial-video-portrait video { aspect-ratio: 3 / 4; }
+        .testimonial-video-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: var(--radius-lg, 16px);
+            overflow: hidden;
+            border: 1px solid var(--border);
+            background: #000;
+        }
+        .testimonial-video-frame iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .testimonial-video-caption {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+            text-align: center;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .testimonial-video-quote {
+            color: var(--text-secondary);
+            font-size: 0.9063rem;
+            font-weight: 300;
+            line-height: 1.6;
+            font-style: italic;
+            margin-bottom: 0.35rem;
+        }
+        .testimonial-video-name {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+        .testimonial-video-name a {
+            color: inherit;
+            text-decoration: none;
+        }
+        .testimonial-video-name a:hover { color: var(--accent); }
+        .testimonial-video-project {
+            font-size: 0.7813rem;
+            color: var(--text-muted);
+            line-height: 1.45;
+            font-weight: 300;
+        }
+
+        .testimonial-rating {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            font-size: 0.9375rem;
+            color: var(--text-secondary);
+            font-weight: 300;
+        }
+        .testimonial-rating strong {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+        .testimonial-rating-stars {
+            color: var(--accent);
+            letter-spacing: 0.05em;
+        }
+
+        @media (max-width: 768px) {
+            .testimonial-video-grid {
+                grid-template-columns: 1fr;
+                gap: 2.25rem;
+            }
+        }
+
+        /* ============================================================
+           Pricing section — rate card, worked examples, fixed products,
+           rules. Lives in the paper pane, so it reads dark-on-light and
+           uses the same tokens as the rest of the page.
+           ============================================================ */
+        .rate-card {
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg, 16px);
+            overflow: hidden;
+            margin-top: 1.5rem;
+        }
+        .rate-row {
+            display: flex;
+            align-items: baseline;
+            gap: 1.25rem;
+            padding: 1.25rem 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .rate-row:last-child { border-bottom: 0; }
+        .rate-row:nth-child(even) { background: var(--surface-hover, rgba(0,0,0,0.02)); }
+        [data-theme="dark"] .rate-row:nth-child(even) { background: rgba(255,255,255,0.03); }
+        .rate-what { flex: 1; min-width: 0; }
+        .rate-name {
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: -0.012em;
+            color: var(--text-primary);
+            margin-bottom: 0.2rem;
+        }
+        .rate-eg {
+            font-size: 0.8438rem;
+            line-height: 1.55;
+            color: var(--text-muted);
+            font-weight: 300;
+        }
+        .rate-price {
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .define-block {
+            margin-top: 1.5rem;
+            padding: 1.5rem 1.75rem;
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg, 16px);
+            background: var(--surface-hover, rgba(0,0,0,0.02));
+        }
+        [data-theme="dark"] .define-block { background: rgba(255,255,255,0.03); }
+        .define-h {
+            font-size: 0.9375rem;
+            font-weight: 600;
+            letter-spacing: -0.012em;
+            color: var(--text-primary);
+            margin-bottom: 0.6rem;
+        }
+        .define-block p {
+            font-size: 0.9063rem;
+            line-height: 1.65;
+            color: var(--text-secondary);
+            font-weight: 300;
+            max-width: 66ch;
+        }
+        .define-block p + p { margin-top: 0.7rem; }
+        .define-eg {
+            margin-top: 0.9rem !important;
+            padding-top: 0.85rem;
+            border-top: 1px dashed var(--border-light);
+        }
+        .define-eg strong { color: var(--text-primary); font-weight: 600; }
+
+        /* Sits between the pricing lede and the rate card, so the framing
+           lands before the first number rather than after the total. Uses
+           the same accent tint as .included-strip, plus a left rule and a
+           label so it reads as a deliberate aside rather than body copy. */
+        .compare-bids {
+            margin: 2rem 0 0;
+            padding: 1.5rem 1.75rem;
+            background: var(--accent-tint, rgba(0,136,219,0.08));
+            border-left: 3px solid var(--accent);
+            border-radius: var(--radius-md, 12px);
+        }
+        .compare-bids-label {
+            margin: 0 0 0.6rem;
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-size: var(--text-xs, 0.75rem);
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--accent-strong, #0077C4);
+        }
+        [data-theme="dark"] .compare-bids-label { color: #4FB8F0; }
+        .compare-bids-body {
+            margin: 0;
+            font-size: 0.9375rem;
+            line-height: 1.7;
+            font-weight: 300;
+            color: var(--text-secondary);
+        }
+        .compare-bids-body strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+        @media (max-width: 768px) {
+            .compare-bids { padding: 1.25rem 1.25rem; }
+        }
+
+        .included-strip {
+            margin-top: 1.5rem;
+            padding: 1.4rem 1.75rem;
+            background: var(--accent-tint, rgba(0,136,219,0.08));
+            border-radius: var(--radius-md, 12px);
+            font-size: 0.9375rem;
+            line-height: 1.65;
+            color: var(--text-secondary);
+            font-weight: 300;
+        }
+        .included-strip strong { color: var(--text-primary); font-weight: 600; }
+
+        .pricing-example {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg, 16px);
+            padding: 1.75rem 1.9rem 1.6rem;
+            margin-top: 1.4rem;
+            background: var(--card-bg, #ffffff);
+        }
+        [data-theme="dark"] .pricing-example { background: rgba(255,255,255,0.02); }
+        .pricing-example-cap {
+            font-size: 0.6875rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+        .pricing-example h3 {
+            font-size: 1.1875rem;
+            font-weight: 600;
+            letter-spacing: -0.015em;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+        .pricing-example-said {
+            font-size: 0.9063rem;
+            line-height: 1.6;
+            color: var(--text-muted);
+            margin-bottom: 0.35rem;
+            max-width: 62ch;
+            font-weight: 300;
+        }
+        .pricing-example-alt {
+            font-size: 0.8125rem;
+            line-height: 1.55;
+            color: var(--text-muted);
+            opacity: 0.75;
+            margin-bottom: 1.25rem;
+            max-width: 62ch;
+            font-weight: 300;
+        }
+        .pricing-tally {
+            border-top: 1px solid var(--border);
+            font-variant-numeric: tabular-nums;
+        }
+        .tally-li {
+            display: flex;
+            align-items: baseline;
+            gap: 1rem;
+            padding: 0.7rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .tally-l {
+            flex: 1;
+            font-size: 0.9063rem;
+            line-height: 1.5;
+            color: var(--text-secondary);
+            font-weight: 300;
+        }
+        .tally-l em { font-style: normal; color: var(--text-muted); }
+        .tally-n {
+            font-size: 0.9375rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            white-space: nowrap;
+        }
+        .tally-sum {
+            display: flex;
+            align-items: baseline;
+            gap: 1rem;
+            padding: 0.95rem 0 0;
+        }
+        .tally-sum-l {
+            flex: 1;
+            font-size: 0.9375rem;
+            font-weight: 600;
+            letter-spacing: 0.01em;
+            color: var(--text-primary);
+        }
+        .tally-sum-n {
+            font-size: 1.875rem;
+            font-weight: 600;
+            letter-spacing: -0.025em;
+            color: var(--accent);
+            white-space: nowrap;
+        }
+        .pricing-why {
+            margin-top: 1.1rem;
+            padding-top: 1rem;
+            border-top: 1px dashed var(--border-light);
+            font-size: 0.875rem;
+            line-height: 1.62;
+            color: var(--text-secondary);
+            font-weight: 300;
+        }
+        .pricing-why strong { color: var(--text-primary); font-weight: 600; }
+        .pricing-why ol {
+            margin: 0.65rem 0 0 1.1rem;
+            columns: 2;
+            column-gap: 1.6rem;
+        }
+        .pricing-why li {
+            font-size: 0.8438rem;
+            line-height: 1.5;
+            color: var(--text-secondary);
+            margin-bottom: 0.3rem;
+            break-inside: avoid;
+        }
+
+        .fixed-products {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+            margin-top: 1.5rem;
+        }
+        .fixed-product {
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg, 16px);
+            padding: 1.6rem 1.75rem;
+        }
+        .fixed-price {
+            font-size: 2.125rem;
+            font-weight: 600;
+            letter-spacing: -0.03em;
+            color: var(--text-primary);
+            line-height: 1;
+            margin-bottom: 0.6rem;
+        }
+        .fixed-price-sub {
+            font-size: 0.9375rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            letter-spacing: 0;
+        }
+        .fixed-product h3 {
+            font-size: 1.0625rem;
+            font-weight: 600;
+            letter-spacing: -0.015em;
+            color: var(--text-primary);
+            margin-bottom: 0.4rem;
+        }
+        .fixed-product p {
+            font-size: 0.9063rem;
+            line-height: 1.62;
+            color: var(--text-secondary);
+            font-weight: 300;
+        }
+
+        .pricing-rules { margin-top: 1.5rem; }
+        .pricing-rule {
+            display: flex;
+            gap: 1.1rem;
+            padding: 1.1rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .pricing-rule:last-child { border-bottom: 0; }
+        .pricing-rule-num {
+            font-size: 0.8125rem;
+            font-weight: 600;
+            color: var(--accent);
+            padding-top: 0.2rem;
+            flex: none;
+            width: 1.4rem;
+            font-variant-numeric: tabular-nums;
+        }
+        .pricing-rule-body { flex: 1; }
+        .pricing-rule h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: -0.015em;
+            color: var(--text-primary);
+            margin-bottom: 0.25rem;
+        }
+        .pricing-rule p {
+            font-size: 0.9063rem;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            font-weight: 300;
+        }
+
+        @media (max-width: 768px) {
+            .rate-row { flex-direction: column; gap: 0.5rem; }
+            .rate-price { font-size: 1.375rem; }
+            .fixed-products { grid-template-columns: 1fr; }
+            .pricing-why ol { columns: 1; }
+            .pricing-example { padding: 1.4rem 1.25rem 1.25rem; }
+            .define-block, .included-strip { padding: 1.25rem; }
+        }
+        @media (min-width: 640px) {
+          .hero-content-inner { padding: 0 2rem; }
+        }
+
+        .hero-h1 {
+          font-family: 'Inter', sans-serif;
+          font-weight: 500;
+          font-size: clamp(2.25rem, 5.5vw, 4.25rem);
+          line-height: 1.05;
+          letter-spacing: -0.03em;
+          margin: 0 auto 1.5rem;
+          max-width: 18ch;
+          color: #FFFFFF;
+          text-wrap: balance;
+        }
+
+        @media (max-width: 768px) {
+          .hero-zone { padding-bottom: 1.5rem; }
+          .hero-zone .hero-content-inner { text-align: center; }
+          .hero-zone .hero-h1 {
+            max-width: 100% !important;
+            font-size: clamp(1.75rem, 8vw, 2.5rem);
+          }
+        }
+        
+        /* ---------- Price It Yourself calculator ----------
+           Same six unit prices as the rate card above; the arithmetic is
+           deliberately checkable by hand. Prices live in one object in the
+           script so they can be changed in a single place. */
+        .calc {
+            border-radius: var(--radius-3xl);
+            box-shadow: inset 0 0 0 1px var(--border);
+            background: var(--paper);
+            overflow: hidden;
+        }
+        .calc-row {
+            display: grid;
+            grid-template-columns: 1fr auto auto;
+            align-items: center;
+            gap: 1.25rem;
+            padding: 1.15rem 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .calc-row:last-child { border-bottom: 0; }
+        .calc-row.is-on { background: var(--n-50); }
+        .calc-name {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--ink);
+            letter-spacing: -0.01em;
+        }
+        .calc-note { font-size: 0.8125rem; color: var(--n-500); margin-top: 0.2rem; line-height: 1.5; }
+        .calc-price {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-weight: 600;
+            font-size: 0.9375rem;
+            color: var(--n-500);
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+        }
+        .calc-row.is-on .calc-price { color: var(--accent-strong, #0077C4); }
+        .calc-stepper {
+            display: flex; align-items: center; gap: 0.35rem;
+            justify-content: flex-end;
+            min-width: 105px;   /* 34 + gap + 26 + gap + 34, the stepper's natural width */
+        }
+        .calc-btn {
+            width: 34px; height: 34px;
+            min-width: 34px;
+            border-radius: 50%;
+            border: 1px solid var(--border-light);
+            background: var(--paper);
+            color: var(--ink);
+            font-size: 1.05rem;
+            line-height: 1;
+            cursor: pointer;
+            display: flex; align-items: center; justify-content: center;
+            transition: border-color 160ms ease, background 160ms ease, color 160ms ease;
+        }
+        .calc-btn:hover { border-color: var(--accent-strong, #0077C4); color: var(--accent-strong, #0077C4); }
+        .calc-btn:disabled { opacity: 0.32; cursor: default; }
+        .calc-btn:disabled:hover { border-color: var(--border-light); color: var(--ink); }
+        /* The risk line is charged once per build however many places it touches,
+           so it gets a switch rather than a counter. Same tokens as .calc-btn. */
+        .calc-toggle {
+            display: flex; align-items: center; justify-content: flex-end;
+            gap: 0.35rem;
+            background: none; border: 0; padding: 0;
+            cursor: pointer; color: var(--ink);
+            font-family: inherit;
+            height: 34px;
+            width: 100%;
+        }
+        /* Track height matches .calc-btn so the switch sits on the same
+           baseline as the steppers, and its width is two buttons plus the
+           gap they sit in, so both controls occupy the same slot. */
+        .calc-toggle-track {
+            position: relative;
+            width: 56px; height: 34px;
+            border-radius: 999px;
+            border: 1px solid var(--border-light);
+            background: var(--paper);
+            transition: background 160ms ease, border-color 160ms ease;
+            flex: none;
+        }
+        .calc-toggle-thumb {
+            position: absolute;
+            top: 50%; left: 4px;
+            width: 24px; height: 24px;
+            margin-top: -12px;
+            border-radius: 50%;
+            background: var(--border-light);
+            transition: transform 160ms ease, background 160ms ease;
+        }
+        .calc-toggle[aria-checked="true"] .calc-toggle-track {
+            background: var(--accent-strong, #0077C4);
+            border-color: var(--accent-strong, #0077C4);
+        }
+        .calc-toggle[aria-checked="true"] .calc-toggle-thumb {
+            transform: translateX(22px);
+            background: #FFFFFF;
+        }
+        .calc-toggle:hover .calc-toggle-thumb { background: var(--accent-strong, #0077C4); }
+        .calc-toggle[aria-checked="true"]:hover .calc-toggle-thumb { background: #FFFFFF; }
+        .calc-toggle:hover .calc-toggle-track { border-color: var(--accent-strong, #0077C4); }
+        .calc-toggle-text {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--ink);
+            min-width: 2ch;
+            text-align: center;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .calc-toggle-track, .calc-toggle-thumb { transition: none; }
+        }
+        .calc-count {
+            min-width: 2ch;
+            text-align: center;
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--ink);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .calc-total {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            background: var(--ink);
+        }
+        .calc-total-label {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.62);
+        }
+        .calc-total-parts { color: rgba(255,255,255,0.92); font-size: 0.875rem; margin-top: 0.3rem; line-height: 1.5; }
+        .calc-total-figure {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-weight: 600;
+            font-size: clamp(1.85rem, 4vw, 2.75rem);
+            letter-spacing: -0.025em;
+            color: #FFFFFF;
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+        }
+        [data-theme="dark"] .calc-total { background: #050505; box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); }
+        .calc-fine { font-size: 0.8125rem; color: var(--n-500); padding: 1rem 1.5rem 0; margin: 0; line-height: 1.6; }
+        .calc-actions {
+            display: flex; flex-wrap: wrap; align-items: center; gap: 0.85rem;
+            padding: 1.25rem 1.5rem 1.5rem;
+        }
+        #calc-reset {
+            background: none;
+            border: 0;
+            padding: 0;
+            cursor: pointer;
+            font-family: var(--font-sans);
+            font-size: 0.875rem;
+            color: var(--n-500);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+        #calc-reset:hover { color: var(--ink); }
+
+        @media (max-width: 640px) {
+            .calc-row { grid-template-columns: 1fr auto; row-gap: 0.85rem; padding: 1.1rem 1.15rem; }
+            .calc-what { grid-column: 1 / -1; }
+            .calc-price { justify-self: start; }
+            .calc-stepper { justify-self: end; }
+            .calc-total { flex-direction: column; align-items: flex-start; gap: 0.5rem; padding: 1.25rem 1.15rem; }
+            .calc-fine, .calc-actions { padding-left: 1.15rem; padding-right: 1.15rem; }
+            .calc-actions .btn-primary { width: 100%; justify-content: center; }
+        }
+        @media (prefers-reduced-motion: reduce) { .calc-btn { transition: none; } }
+        
+        /* ---------- Intro deck blocks (from Launch-Forte-Upwork-Intro-2.pdf) ----------
+           Same Studio grammar the deck already uses: dark ground where it needs
+           weight, numbered principles, photo grid. */
+        .deck-lede {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-weight: 500;
+            font-size: clamp(1.5rem, 3.2vw, 2.25rem);
+            line-height: 1.22;
+            letter-spacing: -0.025em;
+            color: var(--ink);
+            max-width: 22ch;
+            margin: 0 0 1.75rem;
+        }
+        .deck-split {
+            display: grid;
+            grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+            gap: 2.5rem;
+            align-items: start;
+        }
+        .deck-portrait {
+            width: 100%;
+            border-radius: var(--radius-3xl);
+            display: block;
+            /* cap the height so the portrait sits beside the prose rather than
+               towering over it; the crop keeps the face centred */
+            aspect-ratio: 4 / 5;
+            max-height: 460px;
+            object-fit: cover;
+            object-position: center 22%;
+        }
+        .deck-split p { color: var(--n-600); line-height: 1.75; margin: 0 0 1rem; }
+        .deck-split p strong { color: var(--ink); font-weight: 600; }
+
+        .deck-photos {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.25rem;
+            margin-top: 2rem;
+        }
+        .deck-photos img {
+            width: 100%;
+            border-radius: var(--radius-3xl);
+            display: block;
+            /* the sources are already 4:3 — show them whole rather than
+               cropping, which was cutting people out of frame */
+            height: auto;
+        }
+
+        .deck-principles { margin-top: 2rem; }
+        .deck-principle {
+            display: grid;
+            grid-template-columns: 2.5rem minmax(0, 12rem) minmax(0, 1fr);
+            gap: 1.25rem;
+            padding: 1.15rem 0;
+            border-top: 1px solid var(--border);
+            align-items: start;
+        }
+        .deck-principle:last-child { border-bottom: 1px solid var(--border); }
+        .deck-principle-n {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--accent-strong, #0077C4);
+            padding-top: 0.2rem;
+            font-variant-numeric: tabular-nums;
+        }
+        .deck-principle-t {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--ink);
+            letter-spacing: -0.01em;
+        }
+        .deck-principle-d { color: var(--n-600); font-size: 0.9375rem; line-height: 1.65; }
+
+        .deck-callout {
+            margin-top: 2rem;
+            padding: 1.5rem 1.75rem;
+            border-radius: var(--radius-3xl);
+            background: var(--n-50);
+            box-shadow: inset 0 0 0 1px var(--border);
+        }
+        .deck-callout-l {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--n-500);
+            margin: 0 0 0.6rem;
+        }
+        .deck-callout p { margin: 0; color: var(--n-600); line-height: 1.7; }
+        .deck-callout p strong { color: var(--ink); font-weight: 600; }
+
+        /* Two facts instead of three on the intro row. */
+        .deck-facts.deck-facts-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        @media (max-width: 560px) { .deck-facts.deck-facts-two { grid-template-columns: 1fr; } }
+
+        /* Technology Partner: the review contents as a quiet card, and the
+           sample report image framed like the other media on the page. */
+        .tp-review {
+            margin: 2rem 0;
+            padding: 1.5rem 1.75rem;
+            border-radius: var(--radius-lg, 16px);
+            background: var(--accent-tint, rgba(0,136,219,0.08));
+        }
+        .tp-review-l {
+            margin: 0 0 0.75rem;
+            font-size: var(--text-xs, 0.75rem);
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--accent-strong, #0077C4);
+        }
+        [data-theme="dark"] .tp-review-l { color: #4FB8F0; }
+        .tp-review-list { margin: 0; padding-left: 1.2rem; }
+        .tp-review-list li { margin: 0.4rem 0; line-height: 1.6; color: var(--text-secondary); }
+        .tp-figure { margin: 2rem 0; }
+        .tp-figure img {
+            display: block;
+            width: 100%;
+            border-radius: var(--radius-lg, 16px);
+            box-shadow: inset 0 0 0 1px var(--border), 0 12px 40px rgba(10,10,10,0.10);
+        }
+        .tp-figure figcaption { margin-top: 0.75rem; font-size: var(--text-sm, 0.875rem); color: var(--n-500); }
+
+        .deck-facts {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+            margin-top: 2rem;
+        }
+        .deck-fact-l {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-size: 0.6875rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--n-500);
+            margin-bottom: 0.45rem;
+        }
+        .deck-fact-v { color: var(--ink); font-weight: 600; font-size: 0.9375rem; line-height: 1.45; }
+        .deck-fact-v .accentv { color: var(--accent-strong, #0077C4); }
+
+        .deck-ways {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1.25rem;
+            margin-top: 1.75rem;
+        }
+        .deck-way {
+            padding: 1.35rem;
+            border-radius: var(--radius-3xl);
+            box-shadow: inset 0 0 0 1px var(--border);
+            background: var(--paper);
+        }
+        .deck-way-t {
+            font-family: var(--font-display);
+            font-variation-settings: var(--font-display-vars);
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--ink);
+            margin-bottom: 0.5rem;
+        }
+        .deck-way p { margin: 0; color: var(--n-600); font-size: 0.875rem; line-height: 1.6; }
+
+        @media (max-width: 860px) {
+            .deck-split { grid-template-columns: 1fr; gap: 1.5rem; }
+            .deck-portrait { max-width: 100%; aspect-ratio: 3 / 2; max-height: 320px; }
+            .deck-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .deck-ways { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .deck-principle { grid-template-columns: 2rem 1fr; row-gap: 0.4rem; }
+            .deck-principle-d { grid-column: 2; }
+        }
+        @media (max-width: 560px) {
+            .deck-photos { grid-template-columns: 1fr; }
+            .deck-facts, .deck-ways { grid-template-columns: 1fr; }
+            .deck-callout { padding: 1.25rem; }
+        }
+        
+        /* nav-label-nowrap: keep every nav label on one line. Without this the
+           flex row shrinks items and longer labels ("The Fun Stuff", "Launch
+           Forte") wrap mid-phrase in the narrow-desktop band just above the
+           768px hamburger breakpoint, stacking words and inflating the header. */
+        .header-nav a.nav-link { white-space: nowrap; }
+        /* Holding one line costs width, so give it back below 1024px: tighter
+           pills and gaps keep the row — and the theme toggle — inside the
+           viewport instead of pushing the toggle off the right edge. */
+        @media (max-width: 1023px) {
+            .header-nav { gap: 0.1rem; }
+            .header-nav a.nav-link { padding-left: 0.5rem; padding-right: 0.5rem; }
+        }
+        @media (max-width: 880px) {
+            .header-nav { gap: 0; }
+            .header-nav a.nav-link { padding-left: 0.35rem; padding-right: 0.35rem; font-size: 0.8125rem; }
+        }
+    </style>
+<!-- Google tag (gtag.js) for sethforte.com (GA4 property 562021674) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W5NDYYQTL2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-W5NDYYQTL2');
+</script>
+</head>
+<body>
+    <div class="grid-bg"></div>
+    <header class="site-header hero-nav">
+        <div class="header-container">
+            <a href="/" class="header-logo">Seth Forte</a>
+            <nav class="header-nav">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/case-studies.html" class="nav-link">Results</a>
+                <a href="/projects.html" class="nav-link">The Fun Stuff</a>
+                    <a href="/writing.html" class="nav-link">Writing</a>
+                <a href="/about.html" class="nav-link">About</a>
+                <a href="/contact.html" class="nav-link">Contact</a>
+                <a href="https://launchforte.com" class="nav-link" target="_blank" rel="noopener">Launch Forte</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero-zone">
+        <div class="hero-overlay hero-overlay-btm" aria-hidden="true"></div>
+        <div class="hero-content">
+            <div class="hero-content-inner">
+                <img src="headshot-6.jpg" alt="Seth Forte, founder of Launch Forte" class="animate-fade-in" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; display: block; margin: 0 auto 1.5rem; border: 2px solid var(--border-light); position: relative;" width="80" height="80">
+                <p class="eyebrow animate-fade-up animate-delay-1">Seth Forte on Upwork</p>
+                <h1 class="hero-h1 page-title animate-fade-up animate-delay-1">Found me on Upwork? <span class="gradient-text">You're in the right place.</span></h1>
+                <p class="hero-intro animate-fade-up animate-delay-3">Launch Forte is an engineering led consulting company. I design, build, and run the systems businesses use to win customers and run their operations. If you came from my Upwork profile, this is the same person and the same company. Reach me there or right here, whichever you prefer.</p>
+                <div class="credibility-row animate-fade-up animate-delay-3">
+                    <span class="credibility-item">Top Rated</span>
+                    <span class="credibility-item">100% Job Success</span>
+                    <span class="credibility-item">60+ Systems Built</span>
+                </div>
+                <div class="hero-cta animate-fade-up animate-delay-4">
+                    <a href="https://www.upwork.com/freelancers/sethforte" target="_blank" rel="noopener" class="btn-primary">Hire Me on Upwork</a>
+                    <a href="mailto:seth@launchforte.com" class="btn-ghost-link">Or reach me directly</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-wrapper hero-follows">
+
+        <!-- A Short Introduction -->
+        <p class="section-label reveal" style="margin-top: 5rem;">A short introduction</p>
+        <h2 class="deck-lede reveal">Hi, I'm Seth Forte. I build and run the systems behind growing businesses.</h2>
+
+        <div class="deck-facts deck-facts-two reveal">
+            <div>
+                <div class="deck-fact-l">Based in</div>
+                <div class="deck-fact-v">Dallas Fort Worth, Texas</div>
+            </div>
+            <div>
+                <div class="deck-fact-l">Delivery</div>
+                <div class="deck-fact-v">Fixed price</div>
+            </div>
+        </div>
+
+        <!-- Who I Am -->
+        <p class="section-label reveal" style="margin-top: 5rem;">Who I am</p>
+        <h2 class="deck-lede reveal">Built to keep running after I hand it over.</h2>
+
+        <div class="deck-split reveal">
+            <img src="/media/seth-portrait.jpg" alt="Seth Forte" class="deck-portrait" width="706" height="900" loading="lazy">
+            <div>
+                <p>Every system I deliver is monitored, documented, and tested on your real data before it goes live. When something breaks, I want to know before your customers do.</p>
+                <p>I started Launch Forte because I kept meeting owners who had good tools and were still doing the work by hand: proposals, invoices, follow ups, reports, moving information from one place to another. <strong>That's the work I take off your plate.</strong></p>
+                <p>I keep the client list short on purpose. I don't outsource the work, so <strong>the person who scopes your build is the one who builds it.</strong></p>
+            </div>
+        </div>
+
+        <div class="deck-photos reveal">
+            <img src="/media/seth-family.jpg" alt="Seth Forte with his family" width="1100" height="825" loading="lazy">
+            <img src="/media/seth-baking.jpg" alt="Seth Forte baking with his daughter" width="1100" height="825" loading="lazy">
+        </div>
+
+        <div class="deck-callout reveal">
+            <p class="deck-callout-l">Off the clock</p>
+            <p>I work from a small office in Dallas Fort Worth, Texas, with my wife and our daughter close enough to interrupt me at lunch. Off the clock it is the gym, whipping up meals, video games, board games, time with family, and <strong>a standing effort not to completely roast in the Texas heat!</strong></p>
+        </div>
+
+        <!-- Watch -->
+        <section class="video-section reveal" style="margin: 1rem auto 4rem; max-width: 900px;">
+            <span class="video-eyebrow">Watch</span>
+            <h2 class="section-heading reveal" style="padding-top: 0; margin-bottom: 1.5rem;">See how I <span class="gradient-text">work</span>.</h2>
+            <div class="video-wrap">
+                <iframe src="https://www.youtube-nocookie.com/embed/Gy_jhWUUaOU?autoplay=1&amp;mute=1&amp;playsinline=1&amp;rel=0" title="Seth Forte: 2-minute intro" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+            </div>
+        </section>
+
+        <!-- What I Build -->
+        <p class="section-label reveal">What I Build</p>
+        <h2 class="section-heading reveal" style="padding-top: 0;">Systems for <span class="gradient-text">winning customers</span> and running the business.</h2>
+
+        <div class="capability-grid">
+            <a href="https://launchforte.com/what-we-build#lead-systems" target="_blank" rel="noopener" class="capability-card reveal">
+                <h3>Lead and Customer Systems</h3>
+                <p>Instant response on every form, routing that puts the right lead in front of the right person, and follow up that never drops a contact.</p>
+            </a>
+            <a href="https://launchforte.com/what-we-build#revenue-infrastructure" target="_blank" rel="noopener" class="capability-card reveal">
+                <h3>CRM and Revenue Infrastructure</h3>
+                <p>Pipelines that match how your team sells, with payments that tie back to where the customer came from.</p>
+            </a>
+            <a href="https://launchforte.com/what-we-build#ai-orchestration" target="_blank" rel="noopener" class="capability-card reveal">
+                <h3>AI Agents and Integrations</h3>
+                <p>Voice agents, booking agents, and the connections between platforms that don't talk to each other.</p>
+            </a>
+            <a href="https://launchforte.com/what-we-build#reporting" target="_blank" rel="noopener" class="capability-card reveal">
+                <h3>Reporting and Dashboards</h3>
+                <p>Clean data, pipeline visibility, and ad attribution your team trusts.</p>
+            </a>
+        </div>
+
+        <!-- How It Works -->
+        <p class="section-label reveal" style="margin-top: 6rem;">How It Works</p>
+        <h2 class="section-heading reveal" style="padding-top: 0; margin-bottom: 2rem;">How every <span class="gradient-text">engagement</span> runs.</h2>
+
+        <div class="steps-grid">
+            <div class="step-card reveal">
+                <span class="step-number">01</span>
+                <h3>Discovery</h3>
+                <p>We talk through your tools and what's broken. If there's a clean build, I'll tell you. If there isn't, I'll tell you that too.</p>
+            </div>
+            <div class="step-card reveal">
+                <span class="step-number">02</span>
+                <h3>Architect</h3>
+                <p>I design the system before writing code, including data flow, integration points, and failure handling.</p>
+            </div>
+            <div class="step-card reveal">
+                <span class="step-number">03</span>
+                <h3>Build</h3>
+                <p>I write a clear scope, build it, test it on your real data, and keep you updated in plain language.</p>
+            </div>
+            <div class="step-card reveal">
+                <span class="step-number">04</span>
+                <h3>Handoff</h3>
+                <p>Every build includes handoff documentation, one walkthrough session, and thirty days of support after go live. You own everything I build.</p>
+            </div>
+        </div>
+
+        <!-- Technology Partner -->
+        <p class="section-label reveal" style="margin-top: 6rem;">Technology Partner</p>
+        <h2 class="section-heading reveal" style="padding-top: 0;">Stay on <span class="gradient-text">after the build</span>.</h2>
+        <p class="section-body reveal">Once a system is live, I can stay on as your technology partner. I keep an eye on the systems we agree to cover, go through your software and access where I have permission, and send a dated monthly review showing what I checked, what I handled, and what I recommend next.</p>
+
+        <div class="tp-review reveal">
+            <p class="tp-review-l">What the monthly review shows</p>
+            <ul class="tp-review-list">
+                <li>What matters this month</li>
+                <li>What needs you, and what doesn't</li>
+                <li>What I'm handling, with dates</li>
+                <li>Ideas worth a conversation, split into what's already included and what would be a larger project</li>
+            </ul>
+        </div>
+
+        <!-- Sample report image. Waiting on the final "Synthetic Northline first
+             page" screenshot: the current one is from a run that failed Lead
+             review (8/9, PDF hash mismatch), so re-pull it after Fortress
+             resubmits, save it as /media/technology-partner-sample.png, and
+             uncomment this block. Use ONLY the synthetic Northline page; the
+             other screenshots in that thread show real client details.
+        <figure class="tp-figure reveal">
+            <img src="/media/technology-partner-sample.png" alt="A sample Technology Partner monthly review for a synthetic company" loading="lazy">
+            <figcaption>A sample monthly review. Sample data.</figcaption>
+        </figure>
+        -->
+
+        <p class="section-body reveal">Everyday requests can come to me any time, whether that's a fix, an automation, a report, an integration, or a question. I work one active request at a time, and larger projects are quoted separately. How much I can cover depends on the access and tools your accounts allow, and I'll tell you up front which systems are in. It runs month to month and it's optional.</p>
+        <a href="https://www.upwork.com/freelancers/sethforte" target="_blank" rel="noopener" class="btn-primary reveal" style="margin-top: 0.5rem;">Ask About Technology Partner</a>
+
+        <!-- Recent Work -->
+        <p class="section-label reveal" style="margin-top: 6rem;">Recent Work</p>
+        <h2 class="section-heading reveal" style="padding-top: 0;">A few <span class="gradient-text">recent builds</span>.</h2>
+
+        <div class="engagement-list">
+            <div class="engagement-item reveal">
+                <div class="engagement-client">CR Deals</div>
+                <div class="engagement-body">
+                    <h3>Court records automation</h3>
+                    <p>Replaced manual court records pulls with one automated pipeline.</p>
+                </div>
+            </div>
+            <div class="engagement-item reveal">
+                <div class="engagement-client">Modern Bungalow</div>
+                <div class="engagement-body">
+                    <h3>Shopify to Xero product sync</h3>
+                    <p>Shopify to Xero product sync that replaced a discontinued integration. Bulk fetch cut 157 API calls to 2.</p>
+                </div>
+            </div>
+            <div class="engagement-item reveal">
+                <div class="engagement-client">Eden Medical</div>
+                <div class="engagement-body">
+                    <h3>AI booking agent</h3>
+                    <p>AI booking agent tied to the clinic's practice management system. Patients book, reschedule, and cancel on their own across 10+ locations.</p>
+                </div>
+            </div>
+            <div class="engagement-item reveal">
+                <div class="engagement-client">Kingfisher Ads</div>
+                <div class="engagement-body">
+                    <h3>Multi client ad reporting</h3>
+                    <p>Automated monthly ad reporting across multiple clients with different fee structures. It replaced a day of manual work per client each month.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Video Testimonials — every client video, straight under the hero -->
+        <p class="section-label reveal" style="margin-top: 6rem;">Testimonials</p>
+        <h2 class="section-heading reveal" style="padding-top: 0; margin-bottom: 0.75rem;">Straight from the <span class="gradient-text">clients</span>.</h2>
+        <p class="section-body reveal" style="margin-bottom: 2rem;">Six clients on camera, in their own words. Every one of these is a build that shipped.</p>
+
+        <div class="testimonial-video-grid">
+            <div class="testimonial-video reveal">
+                <div class="testimonial-video-media">
+                    <script src="https://widget.senja.io/widget/4865e92f-be0e-4665-a6b8-2d195d8f4741/platform.js" type="text/javascript" async></script>
+                    <div class="senja-embed" data-id="4865e92f-be0e-4665-a6b8-2d195d8f4741" data-mode="shadow" data-lazyload="true" style="display: block; width: 100%;"></div>
+                </div>
+                <div class="testimonial-video-caption">
+                    <p class="testimonial-video-quote">"He stood out from the pack real quickly. We'll use him for any job we ever have."</p>
+                    <span class="testimonial-video-name">Matt Juels, Six Months to Speech</span>
+                    <span class="testimonial-video-project">CRM build and automation for an online coaching program</span>
+                </div>
+            </div>
+
+            <div class="testimonial-video reveal">
+                <div class="testimonial-video-media">
+                    <script src="https://widget.senja.io/widget/36af0ec6-70f0-4a77-96dc-bb6ca9a62e42/platform.js" type="text/javascript" async></script>
+                    <div class="senja-embed" data-id="36af0ec6-70f0-4a77-96dc-bb6ca9a62e42" data-mode="shadow" data-lazyload="true" style="display: block; width: 100%;"></div>
+                </div>
+                <div class="testimonial-video-caption">
+                    <p class="testimonial-video-quote">"10 out of 10 experience. Absolutely recommend."</p>
+                    <span class="testimonial-video-name">Chelsea Juels, Six Months to Speech</span>
+                    <span class="testimonial-video-project">Full platform migration from Kajabi to GoHighLevel</span>
+                </div>
+            </div>
+
+            <div class="testimonial-video reveal">
+                <div class="testimonial-video-media">
+                    <video controls playsinline preload="metadata" poster="https://launchforte.com/videos/danielle-poster.jpg" src="https://launchforte.com/videos/danielle-review.mp4" title="Danielle Sandusky testimonial"></video>
+                </div>
+                <div class="testimonial-video-caption">
+                    <span class="testimonial-video-name">Danielle Sandusky, Modern Bungalow</span>
+                    <span class="testimonial-video-project">Order and pricing automation for a furniture company</span>
+                </div>
+            </div>
+
+            <div class="testimonial-video reveal">
+                <div class="testimonial-video-media">
+                    <script src="https://widget.senja.io/widget/1161d123-faf7-49e0-b44d-9e6b20136c66/platform.js" type="text/javascript" async></script>
+                    <div class="senja-embed" data-id="1161d123-faf7-49e0-b44d-9e6b20136c66" data-mode="shadow" data-lazyload="true" style="display: block; width: 100%;"></div>
+                </div>
+                <div class="testimonial-video-caption">
+                    <span class="testimonial-video-name"><a href="https://itellemedia.com" target="_blank" rel="noopener">Steve Tirogene, Itelle Media</a></span>
+                    <span class="testimonial-video-project">AI strategy and systems advisory</span>
+                </div>
+            </div>
+
+            <div class="testimonial-video reveal">
+                <div class="testimonial-video-media testimonial-video-portrait">
+                    <video controls playsinline preload="metadata" poster="https://launchforte.com/videos/matt-poster.jpg" src="https://launchforte.com/videos/video-1.mp4" title="Matt Juels testimonial"></video>
+                </div>
+                <div class="testimonial-video-caption">
+                    <span class="testimonial-video-name">Matt Juels, Six Months to Speech</span>
+                    <span class="testimonial-video-project">CRM build and automation for an online coaching program</span>
+                </div>
+            </div>
+
+            <div class="testimonial-video reveal">
+                <div class="testimonial-video-media">
+                    <div class="testimonial-video-frame">
+                        <iframe src="https://app.heygen.com/embeds/8afdada80e4c4371978e3076986b4b7f" title="Cordaryl Cousar testimonial" loading="lazy" allow="encrypted-media; fullscreen; autoplay; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="testimonial-video-caption">
+                    <span class="testimonial-video-name">Cordaryl Cousar, Electronics Surgeon</span>
+                    <span class="testimonial-video-project">Growth systems architecture and advisory</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonial-rating reveal">
+            <strong>5.0</strong>
+            <span class="testimonial-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span>across all platforms</span>
+        </div>
+
+        <!-- What Clients Say -->
+        <h2 class="section-heading reveal">What <span class="gradient-text">Clients</span> Say</h2>
+
+        <div class="review-card reveal">
+            <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <p class="review-text">"Seth is my go-to for all of my automation projects now. His process in defining the project scope ahead of time ensures that I get everything I need and we're on the same page throughout."</p>
+            <div class="review-attribution">
+                <span class="review-name">Danielle, Modern Bungalow</span>
+                <span class="review-project">Product Sync Automation</span>
+            </div>
+        </div>
+
+        <div class="review-card reveal">
+            <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <p class="review-text">"Extremely knowledgeable and patient. He thought outside the box to offer solutions we did not consider. Highly recommend and we will use him again."</p>
+            <div class="review-attribution">
+                <span class="review-name">Alex, UDI Group</span>
+                <span class="review-project">Review System Development</span>
+            </div>
+        </div>
+
+        <div class="review-card reveal">
+            <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <p class="review-text">"Seth is an amazing rare breed. He is not just focused on what is asked of him, he actually scopes the need to make sure the work meets your need to the maximum level. Brilliant Developer and the kind of man you wished was your neighbor."</p>
+            <div class="review-attribution">
+                <span class="review-name">Mark, San Florida</span>
+                <span class="review-project">Web Development</span>
+            </div>
+        </div>
+
+        <div class="review-card reveal">
+            <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <p class="review-text">"If you need an automation specialist, stop looking right now and hire Seth. He will blow your mind with his knowledge and his ability to take your idea and not only understand what you want to achieve but also build on it without ever overwhelming you with jargon. His communication is phenomenal, and you will always know the next steps for your project. I was absolutely blown away by the experience working with Seth, and I highly recommend him!"</p>
+            <div class="review-attribution">
+                <span class="review-name">Andrew, Kingfisher Ads</span>
+                <span class="review-project">Automation</span>
+            </div>
+        </div>
+
+        <a href="/reviews.html" class="btn-link reveal" style="margin-top: 0.75rem;">All reviews &rarr;</a>
+
+        <!-- Closing CTA -->
+        <div class="cta-block reveal">
+            <h2><span class="gradient-text">Launch Forte</span> is my company.</h2>
+            <p class="body-text">Upwork is one door in. If you're ready to start, a message there is the fastest way. If you'd rather email me, that works too, and it's the same person either way.</p>
+            <div class="cta-buttons">
+                <a href="https://www.upwork.com/freelancers/sethforte" target="_blank" rel="noopener" class="btn-primary">Hire Me on Upwork</a>
+                <a href="mailto:seth@launchforte.com" class="btn-ghost">Email Me</a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer-section">
+            <a href="mailto:seth@launchforte.com" class="footer-email-main">seth@launchforte.com</a>
+
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="/about.html">About</a></li>
+                        <li><a href="/case-studies.html">Results</a></li>
+                        <li><a href="/writing.html">Writing</a></li>
+                        <li><a href="/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/seth-forte/" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="/upwork.html">Upwork</a></li>
+                        <li><a href="mailto:seth@launchforte.com">Email</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Elsewhere</h4>
+                    <ul>
+                        <li><a href="https://launchforte.com" target="_blank" rel="noopener">Launch Forte</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>
+                    <p class="footer-location">Based in Dallas Fort Worth. Serving clients nationwide.</p>
+                    <p class="copyright">&copy; 2026 Seth Forte. All rights reserved.</p>
+                </div>
+                </div>
+        </div>
+    </main>
+
+    <script src="/scroll-reveal.js"></script>
+    <script src="/theme-toggle.js"></script>
+    <script src="/scroll-top.js"></script>
+    <script src="/hamburger.js"></script>
+
+    <!-- Sticky header: transparent while a dark hero is behind it, solid once
+         the paper pane scrolls under. Pages with no dark hero are solid from
+         first paint. Shared verbatim across the site. -->
+    <script>
+        (function() {
+            var header = document.querySelector('.site-header');
+            if (!header) return;
+            var hero = document.querySelector('.hero-zone, .hero-cinematic, .page-hero.has-video, .page-hero-zone');
+            function sync() {
+                var stuck = true;
+                if (hero) {
+                    stuck = hero.getBoundingClientRect().bottom <= header.offsetHeight + 4;
+                }
+                header.classList.toggle('is-stuck', stuck);
+                // the hamburger is a fixed sibling of the header, so it needs
+                // its own hook to know which ground it is currently over
+                document.body.classList.toggle('past-hero', stuck);
+            }
+            sync();
+            window.addEventListener('scroll', sync, { passive: true });
+            window.addEventListener('resize', sync);
+            window.addEventListener('load', sync);
+        })();
+    </script>
+
+    <!-- Hide the poster once the video actually has frames, so the two never
+         blend. Falls back to leaving the poster up if playback never starts. -->
+    <script>
+        (function() {
+            var v = document.getElementById('hero-video');
+            if (!v) return;
+            var layer = v.closest('.hero-video-layer');
+            if (!layer) return;
+            function live() { layer.classList.add('video-live'); }
+            v.addEventListener('playing', live);
+            v.addEventListener('loadeddata', function() { if (v.readyState >= 2) live(); });
+            if (v.readyState >= 2 && !v.paused) live();
+        })();
+    </script>
+
+    <script>
+      (function() {
+        var nav = document.querySelector('.hero-nav');
+        if (!nav) return;
+        function sync() {
+          nav.classList.toggle('is-scrolled', window.scrollY > 120);
+        }
+        sync();
+        window.addEventListener('scroll', sync, { passive: true });
+      })();
+    </script>
+
+<script>
+(function () {
+  if (typeof gtag !== 'function') return;
+  // Calendly link clicks (any page)
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="leadconnectorhq.com"], a[href*="calendly.com"]');
+    if (a) gtag('event', 'booking_click', { link_url: a.href.split('?')[0], page_path: location.pathname });
+  }, true);
+})();
+</script>
+</body>
+</html>
