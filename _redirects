@@ -16,3 +16,7 @@
 
 # 404 found in Search Console (last crawled Jun 20 2026). Closest live topic. (#478)
 /resources/what-is-business-automation  /articles/business-automation-cost.html  301
+
+# Removed case study
+/work/the-11r-shop       /case-studies    301
+/work/the-11r-shop.html  /case-studies    301
