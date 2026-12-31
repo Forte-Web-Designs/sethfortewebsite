@@ -20,3 +20,7 @@
 # Removed case study
 /work/the-11r-shop       /case-studies    301
 /work/the-11r-shop.html  /case-studies    301
+
+# Removed Upwork page (410 Gone so search engines drop it)
+/upwork       /404.html  410
+/upwork.html  /404.html  410
